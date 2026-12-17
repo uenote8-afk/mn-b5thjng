@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>MN　第1号</title>
+<style>
+:root{--paper:#ffffff;--ink:#111111;--sub:#666666;--rule:#d9d9d9;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;line-height:1.8}
+main{max-width:640px;margin:0 auto;padding:28px 20px 80px}
+header.mast{border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+header.mast .name{font-size:30px;font-weight:600;letter-spacing:.18em;text-align:center}
+header.mast .date{font-size:12px;color:var(--sub);text-align:center;letter-spacing:.08em;margin-top:2px}
+.sec{font-size:13px;letter-spacing:.2em;color:var(--sub);margin:30px 0 4px;padding-bottom:4px;border-bottom:1px solid var(--ink)}
+a.item{display:block;color:inherit;text-decoration:none;padding:18px 0;border-bottom:1px solid var(--rule)}
+a.item h3{font-size:19px;line-height:1.5;margin:0 0 8px;font-weight:600}
+a.item p{font-size:15px;line-height:1.85;margin:0;color:#222222}
+a.item img{display:block;width:100%;height:auto;margin:0 0 12px;filter:grayscale(1)}
+.back{display:inline-block;color:var(--sub);text-decoration:none;font-size:14px;letter-spacing:.1em;margin:4px 0 18px}
+article h1{font-size:24px;line-height:1.5;margin:0 0 8px;font-weight:600}
+article .meta{font-size:12px;color:var(--sub);letter-spacing:.06em;margin:0 0 20px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+article .meta a{color:var(--sub)}
+article .meta span{white-space:nowrap}
+article p{font-size:16.5px;line-height:1.95;margin:0 0 1.1em}
+article h2{font-size:18px;margin:1.8em 0 .6em}
+article img{display:block;width:100%;height:auto;margin:0 0 18px;filter:grayscale(1)}
+.elapsed{position:fixed;left:0;right:0;bottom:0;text-align:center;font-size:12px;letter-spacing:.12em;color:var(--sub);background:var(--paper);padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--rule)}
+[hidden]{display:none!important}
+button.xpost{display:inline-block;margin:0 0 22px;padding:7px 16px;border:1px solid var(--ink);background:#ffffff;color:var(--ink);font:inherit;font-size:14px;letter-spacing:.06em;line-height:1.4;cursor:pointer}
+.draft{border:1px solid var(--ink);padding:14px 14px 12px;margin:-6px 0 26px;background:#ffffff}
+.draft .lbl{font-size:12px;color:var(--sub);letter-spacing:.06em;margin:0 0 8px;line-height:1.6}
+.draft .dtext{display:block;margin:0;padding:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line-height:1.8;color:var(--ink)}
+.draft .close{display:inline-block;margin-top:8px;padding:0;border:0;background:none;font:inherit;font-size:13px;color:var(--sub);letter-spacing:.06em;cursor:pointer}
+.draft .quote{border:1px solid var(--rule);padding:10px 12px;margin:10px 0 2px}
+.draft .quote p{margin:0;font-size:13px;line-height:1.6;color:var(--ink)}
+.draft .quote .qh{font-size:12px;color:var(--sub);letter-spacing:.06em}
+.draft .quote .qu{word-break:break-all}
+.draft .quote .qu a{color:var(--sub)}
+.row{border-bottom:1px solid var(--rule)}
+a.item{border-bottom:0;padding-bottom:6px}
+a.item p{font-size:15.5px}
+.row{position:relative}
+a.item{padding-right:34px}
+.rate{position:absolute;right:-6px;bottom:4px}
+.rate .star{display:block;border:0;background:none;padding:8px;margin:0;line-height:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rate .star svg{display:block;fill:none;stroke:#9a9a9a;stroke-width:1.4;stroke-linejoin:round}
+.rate .star[aria-pressed="true"] svg{fill:#111111;stroke:#111111}
+.pg{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:8px;font-size:11px;letter-spacing:.14em;color:var(--sub)}
+.pg .pgn{margin-right:4px}
+.pg .dot{width:5px;height:5px;border-radius:50%;border:1px solid #999999;background:transparent}
+.pg .dot.on{background:#111111;border-color:#111111}
+.panes{touch-action:pan-y}
+.ttl{font-size:16.5px;line-height:1.5;margin:0 0 6px;font-weight:600}
+.by{font-size:11.5px;line-height:1.5;color:var(--sub);letter-spacing:.04em;margin:6px 0 0}
+</style></head>
+<body><main>
+<div id="list"><header class="mast"><div class="name">MN</div><div class="date">2026年12月17日（木）　第1号</div><div class="pg" aria-live="polite"><span class="pgn">おすすめ</span><span class="dot on"></span><span class="dot"></span></div></header><div class="panes"><div class="pane" data-pane="0"><div class="grp" data-kind="x"><div class="sec">Xのポスト</div><div class="row" data-follow="1" data-id="x2" data-kind="x" data-topics="note"><a class="item" href="#x2"><img src="[B64]" alt=""><h3 class="ttl">noteが読まれる紹介ポストの10の型</h3><p>「新しい記事を書きました」とリンクだけ貼っていた頃の自分に教えたい、noteの紹介ポストの型を10個、画像で並べたポスト。リンクだけのポストはなかなか読まれない、として、次の紹介で1つだけ使うよう勧めている。</p><p class="by">やまだ　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x3" data-kind="x" data-topics="note"><a class="item" href="#x3"><h3 class="ttl">けっきょく、「やめない人」が1番強い</h3><p>取材をするライターとして、noteとXを2018年からほぼ毎日続けてきた筆者のポスト。リンク先のnoteでは、周りが入れ替わる中で残ったのは「やめない人」だと書いている。</p><p class="by">いしかわゆき（ゆぴ）　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x4" data-kind="x" data-topics="ai"><a class="item" href="#x4"><h3 class="ttl">毎朝Grok Botに伸びているポストを拾わせる</h3><p>フォロワー6,400人の投稿者が、毎朝Grok Botに伸びている5アカウントの直近24時間のポストを調べさせ、表示数をフォロワー数で割った上位3本のフック・型・中身を書き出させている。自分は題材を変えて書き直す。</p><p class="by">Zoost　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x5" data-kind="x" data-topics="ai"><a class="item" href="#x5"><h3 class="ttl">毎朝noteを巡回して1日1つ紹介させる</h3><p>深津貴之が、ChatGPTやMuseに「毎朝noteを巡回して、自分の人生に役立つポジティブな記事を1日1つ紹介して」と頼むとよい、と書いた。</p><p class="by">深津 貴之　12月15日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x6" data-kind="x" data-topics="note"><a class="item" href="#x6"><h3 class="ttl">noteで月100万以上まで伸びる人</h3><p>noteで月100万以上まで伸びる人は、とにかく書き、高速でPDCAを回し、さらに書き続ける。伸びない人は考える時間が長すぎる、として、最初の3か月で4000文字以上の記事を最低300本は書きたい、と書いている。</p><p class="by">内向哲学　11月22日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x7" data-kind="x" data-topics="business"><a class="item" href="#x7"><h3 class="ttl">YouTubeリサーチで見ているポイント100個</h3><p>15チャンネルを立ち上げ5つ売却した運営者が、市場選び、伸びているチャンネル、サムネ、冒頭30秒、公開後の見方まで、リサーチで確かめる100項目を並べた。1チャンネルの立ち上げで約300チャンネルを見るという。</p><p class="by">みま　12月15日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x8" data-kind="x" data-topics="ai"><a class="item" href="#x8"><h3 class="ttl">Museにお願いしてること100個</h3><p>予定の組み立て、行動ログ、通院の持ち物確認など、投稿者がAIのMuseに頼んでいることを100個、番号付きで並べたポスト。</p><p class="by">朝霧あき　11月28日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x9" data-kind="x" data-topics="other"><a class="item" href="#x9"><h3 class="ttl">読んだ本は、全部記録しろ</h3><p>読んだ本は、タイトルと一言の評価を書き、慣れたら時間と感想を足して全部記録する。数年分たまると積み上げが見えて、自信が生まれるという。</p><p class="by">長倉顕太　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x10" data-kind="x" data-topics="other"><a class="item" href="#x10"><h3 class="ttl">10年腐らない本5冊</h3><p>AI時代でも10年腐らない本として、人生の地図、審美眼、意思決定、時間の使い方、健康の5冊を挙げ、まず最初の1冊から読もうと勧めている。</p><p class="by">Saki　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x11" data-kind="x" data-topics="other"><a class="item" href="#x11"><h3 class="ttl">AIで疲弊した人が脱落していく</h3><p>AIで多くの人が忙しくなり疲弊している。あと1、2年で疲弊した人が脱落し、最後まで走り抜いた人だけが大きな実りを手にする、競争はさらに激しくなる、と書いた。</p><p class="by">Kazuki Fujisawa　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x12" data-kind="x" data-topics="other"><a class="item" href="#x12"><img src="[B64]" alt=""><h3 class="ttl">7年前から本質的なことしか言ってない</h3><p>「我ながら7年前から本質的なことしか言ってないわたしすごい」と、自分のnoteのマガジンへのリンクを添えたポスト。</p><p class="by">いしかわゆき（ゆぴ）　12月16日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x13" data-kind="x" data-topics="note"><a class="item" href="#x13"><h3 class="ttl">note内集客を攻略する</h3><p>noteを伸ばしたいなら「note内集客」を攻略したほうがいい、というポスト。ビッグワードで検索上位に出る記事を書き、タイトルを考え、一次情報を詰め込む。過去の記事があとから読者を連れてくる、という。</p><p class="by">やまだ　12月15日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x14" data-kind="x" data-topics="note"><a class="item" href="#x14"><img src="[B64]" alt=""><h3 class="ttl">noteの書き出し10の型</h3><p>noteは1行目で読まれるかが決まる、として、「今日は◯◯について書きます」から始めていた頃の自分に教えたい書き出しの10の型を画像で並べたポスト。</p><p class="by">やまだ　12月15日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x15" data-kind="x" data-topics="xpost"><a class="item" href="#x15"><h3 class="ttl">X収益化「視座が低い」</h3><p>8日で収益化した投稿者が、X収益化を目指す人は視座が低い、過程と目的を履き違えるな、と書く。トレンドや伸びる型は拡声器にすぎず、薬に飲まれて道具に使われるのが一番ダサいという。</p><p class="by">StudioYebisu　12月3日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x16" data-kind="x" data-topics="restaurant"><a class="item" href="#x16"><h3 class="ttl">黒瀬流　飲食店集客術5ステップ</h3><p>全店舗黒字の飲食店経営者が、自分の集客術を5ステップで紹介。まずはSNS、地図、グルメサイトなど全部やり、SNSを極め、効果を検証していく。</p><p class="by">黒瀬　8月5日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x17" data-kind="x" data-topics="restaurant"><a class="item" href="#x17"><h3 class="ttl">飲食店はSNSだけでは売れない</h3><p>飲食店はSNSをやっただけでは売れない。SNSでリーチが取れそうな商品を開発し、そのうえで適切に運用する。この2つが要る、と書いている。</p><p class="by">黒瀬　1月28日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x18" data-kind="x" data-topics="ai"><a class="item" href="#x18"><img src="[B64]" alt=""><h3 class="ttl">AIで「仕事を奪われるか占い」を作った内幕</h3><p>川邊健太郎の連載「AIソロプレナー珍道中30」。AIと一緒に作ったWebサービス「仕事を奪われるか占い」の内幕を書いた記事。</p><p class="by">川邊健太郎　12月15日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x19" data-kind="x" data-topics="note"><a class="item" href="#x19"><img src="[B64]" alt=""><h3 class="ttl">「熱量」と「読みやすさ」は別物</h3><p>目次や改行、太字は視覚的な「わかりやすさ」で、「熱量」とは切り分けるべきだという。わかりやすい形は残しつつ、主観的な意見や心の声をもっと出したほうがよい、と書いている。</p><p class="by">いしかわゆき（ゆぴ）　12月14日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x20" data-kind="x" data-topics="account"><a class="item" href="#x20"><h3 class="ttl">フォロワー0ならAIを教えるポジション</h3><p>フォロワーゼロから始めるなら、AIをわかりやすく教えるポジションを取る、という案。毎日ポストし、1,000人になったらロードマップを教材にし、自分の状況に合わせてニッチ化する。</p><p class="by">しゅうへい　12月12日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="0" data-id="x21" data-kind="x" data-topics="ai"><a class="item" href="#x21"><h3 class="ttl">ブクマを見返さない人の使い方</h3><p>Xのブックマークを見返さない人向けに、Grok Botが毎日メモにし、Google Driveに置き、Dotsが読んで提案する使い方を3段階で紹介。流れていく投稿があとから使えるネタに変わるという。</p><p class="by">Fujin🌪AI自動化の人　12月8日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x22" data-kind="x" data-topics="ai"><a class="item" href="#x22"><img src="[B64]" alt=""><h3 class="ttl">AIに図々しくなれ（AIソロプレナー珍道中29）</h3><p>川邊健太郎の連載「AIソロプレナー珍道中29」。AIを使いこなすのではなく、AIに図々しくなれ、という話。音声でのやり取りやバイブコーディング、AI秘書について書いている。</p><p class="by">川邊健太郎　12月10日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div><div class="row" data-follow="1" data-id="x23" data-kind="x" data-topics="business"><a class="item" href="#x23"><h3 class="ttl">AI導入サポートの副業相場</h3><p>AIの導入サポートで副業するなら1社か2社で成り立つ、として、1回5万円、月10万円、保守で月1万〜3万円といった金額を挙げている。最初は無料で見せるところから。</p><p class="by">しゅうへい　12月12日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div></div><div class="grp" data-kind="note"><div class="sec">noteの記事</div><div class="row" data-follow="0" data-id="note1" data-kind="note" data-topics="note"><a class="item" href="#note1"><img src="[B64]" alt=""><h3 class="ttl">noteで月100万円を続けるには「突然1からやりなおす」ことになったら</h3><p>note単体で月100万円以上を続けている金沢容が、突然1からやり直すならどうするかを書いた有料記事。要点は、勝てるポジションを選ぶ、自分だけの経験と個性を商品化する、続けられる環境をつくる、の3つ。AIのノウハウnoteより、経験に基づく一次情報や「やってみた系」が売れる、という。</p><p class="by">金沢 容　12月17日</p></a><div class="rate"><button type="button" class="star" aria-pressed="false" aria-label="星"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.85 5.95 6.55.88-4.78 4.55 1.2 6.5L12 17.55l-5.82 3.13 1.2-6.5L2.6 9.63l6.55-.88z"/></svg></button></div></div></div></div><div class="pane" data-pane="1" hidden></div></div></div>
+<article id="a-note1" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>noteで月100万円を続けるには「突然1からやりなおす」ことになったら</h1>
+<p class="meta"><span>noteの記事</span>　<span>金沢 容</span>　<span>2026年12月17日</span>　<span><a href="https://note.com/kanazawa_you/n/nce6670f47100" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="note1">Xに投稿</button>
+<div class="draft" id="d-note1" hidden>
+<p class="lbl">下書き：本文にnoteのURLが付く形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">noteで月100万円を続けるには「突然1からやりなおす」ことになったら
+
+note単体で月100万円以上を続けている金沢容が、突然1からやり直すならどうするかを書いた有料記事。要点は、勝てるポジションを選ぶ、自分だけの経験と個性を商品化する、続けられる環境をつくる、の3つ。AIのノウハウnoteより、経験に基づく一次情報や「やってみた系」が売れる、という。
+
+https://note.com/kanazawa_you/n/nce6670f47100</pre>
+<button type="button" class="close" data-close="note1">閉じる</button>
+</div>
+<img src="[B64]" alt="">
+<p>この記事では、生成AI（ChatGPT、GEMINI、Claude、MUSEなどのエージェント含む）を一切使わず、自身の経験と知識、感覚のみを頼りに文章を作っていきます。</p>
+<p>というのも、この記事を書くにあたって、僕が誰かということと、このタイトルだけをChatGPT、Gemini、Claude、MUSEに叩き込んでみたのですが、全部カスみたいなアウトプットしか返ってこなかったからです。これは、僕の中では、まあそうだろうなぁと思っていたことですが、生成AIって「お金儲け」にめっぽう弱いんですよ。</p>
+<p>なぜ弱いか？<br>そもそもですね、商売っていうのは、「人間の感情に寄り添う」が根底にあるんです。だから感情を理解しないAIには、知識があっても商売の基礎が抜け落ちている。だから、それらしい戦略を瞬時に策定できても、全く通用する代物ではないわけです。</p>
+<p>また、AIは、「帰納的推論」がめっぽう弱いです。<br>たとえばですよ、月商100万円を超えているとみられるnoteクリエイター100人をトラッキングさせて、模倣した戦略を作らせるとしますよ。それで出力されてくるのは、「過去の事実」つまりただの一般論です。それを読むのはプラスになるでしょうが、商売に必要な帰納的推論にはたどりつけません。</p>
+<p>で、反証的になりますけど、これらのハードルをすでにAIが超えているなら、みなさん苦もなく売上をバンバン上げてるじゃないですか。でも現実はそうじゃない。それが何よりの証拠です。</p>
+<p>そんなわけで、今回の”note単体で月間100万円以上の売上を継続させている僕が、「突然1からやりなおす」ことになったら、どうやって同じレベルまで伸ばすか？”という記事は、今から僕の脳みその中にあるものだけで出力していきます。めちゃくちゃ面倒くさいし時間もかかりますが、実際に売上を数年にわたってトップレベルで上げ続けている人間の生の思考、データ、帰納的推論の結晶です。</p>
+<p>それでは参りましょう。</p>
+<p>最初に結論からいきます。<br>取り組むべきことは、<br>1.自分が勝てるポジションを選ぶ。<br>2.自分にしか提供できない経験と個性を商品化する。<br>3.自分が持続的に活動できる経済的・精神的環境をつくる<br>の3つです。自分という人間の特性を理解し、その特性が最も高く評価される市場に自分を配置することができれば、売上の多寡はあれど、商売自体は成り立つでしょう。</p>
+<p>言うは易く行うは難し。<br>実現のために必要な細かなことを具体的に説明していきます。</p>
+<p>（ここから先は有料部分のため、noteで読めます）</p>
+</article>
+<article id="a-x2" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>noteが読まれる紹介ポストの10の型</h1>
+<p class="meta"><span>Xのポスト</span>　<span>やまだ @yamada_noter</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/yamada_noter/status/2132937238015062138" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x2">Xに投稿</button>
+<div class="draft" id="d-x2" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">noteが読まれる紹介ポストの10の型
+
+「新しい記事を書きました」とリンクだけ貼っていた頃の自分に教えたい、noteの紹介ポストの型を10個、画像で並べたポスト。リンクだけのポストはなかなか読まれない、として、次の紹介で1つだけ使うよう勧めている。
+
+https://x.com/yamada_noter/status/2132937238015062138</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">やまだ @yamada_noter</p><p class="qu"><a href="https://x.com/yamada_noter/status/2132937238015062138" target="_blank" rel="noopener">https://x.com/yamada_noter/status/2132937238015062138</a></p></div><button type="button" class="close" data-close="x2">閉じる</button>
+</div>
+<p>Xで「新しい記事を書きました」と<br>リンクだけ貼っていたころの僕に教えたい、<br>noteの紹介ポストの10の型。</p>
+<p>リンクだけのポストは、<br>なかなか読まれません。</p>
+<p>次の紹介で、1つだけ使ってみてください。</p>
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+</article>
+<article id="a-x3" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>けっきょく、「やめない人」が1番強い</h1>
+<p class="meta"><span>Xのポスト</span>　<span>いしかわゆき（ゆぴ） @milkprincess17</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/milkprincess17/status/2133132179991589346" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x3">Xに投稿</button>
+<div class="draft" id="d-x3" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">けっきょく、「やめない人」が1番強い
+
+取材をするライターとして、noteとXを2018年からほぼ毎日続けてきた筆者のポスト。リンク先のnoteでは、周りが入れ替わる中で残ったのは「やめない人」だと書いている。
+
+https://x.com/milkprincess17/status/2133132179991589346</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">いしかわゆき（ゆぴ） @milkprincess17</p><p class="qu"><a href="https://x.com/milkprincess17/status/2133132179991589346" target="_blank" rel="noopener">https://x.com/milkprincess17/status/2133132179991589346</a></p></div><button type="button" class="close" data-close="x3">閉じる</button>
+</div>
+<p>たぶんわたしはレアなのだと思う。</p>
+<p>最初から取材をするライターで、noteを更新している。今も取材をするライターで、noteを更新している。そして、Xはほぼ毎日欠かさずに更新している。</p>
+<p>Xを始めた2018年から、一度も休んでいない。</p>
+<p>けっきょく、「やめない人」が1番強い<br><a href="https://note.com/milkprincess17/n/n9a35fa2a1839?from=notice" target="_blank" rel="noopener">https://note.com/milkprincess17/n/n9a35fa2a1839?from=notice</a></p>
+</article>
+<article id="a-x4" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>毎朝Grok Botに伸びているポストを拾わせる</h1>
+<p class="meta"><span>Xのポスト</span>　<span>Zoost @zoost03</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/zoost03/status/2132982270520594865" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x4">Xに投稿</button>
+<div class="draft" id="d-x4" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">毎朝Grok Botに伸びているポストを拾わせる
+
+フォロワー6,400人の投稿者が、毎朝Grok Botに伸びている5アカウントの直近24時間のポストを調べさせ、表示数をフォロワー数で割った上位3本のフック・型・中身を書き出させている。自分は題材を変えて書き直す。
+
+https://x.com/zoost03/status/2132982270520594865</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">Zoost @zoost03</p><p class="qu"><a href="https://x.com/zoost03/status/2132982270520594865" target="_blank" rel="noopener">https://x.com/zoost03/status/2132982270520594865</a></p></div><button type="button" class="close" data-close="x4">閉じる</button>
+</div>
+<p>I&#x27;m at 6,400 followers on X, and every morning a Grok Bot checks 5 fast-growing accounts for me. It finds the posts with the most views per follower, so I see what&#x27;s working before I write anything.</p>
+<p>Set it up like this.</p>
+<p>1. Create a bot called &quot;outlier finder&quot;.<br>2. Connect it to X.<br>3. Give it 5 accounts in your niche that are growing right now, with under 20,000 followers.<br>4. Every morning it pulls their posts from the last 24 hours.<br>5. It divides each post&#x27;s views by that account&#x27;s follower count and lists the top 3.<br>6. For each one it writes the hook, the format and what the post gave away.<br>7. You write your own version with a different subject, in your own words.</p>
+</article>
+<article id="a-x5" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>毎朝noteを巡回して1日1つ紹介させる</h1>
+<p class="meta"><span>Xのポスト</span>　<span>深津 貴之 @fladdict</span>　<span>2026年12月15日</span>　<span><a href="https://x.com/fladdict/status/2132762389863088226" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x5">Xに投稿</button>
+<div class="draft" id="d-x5" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">毎朝noteを巡回して1日1つ紹介させる
+
+深津貴之が、ChatGPTやMuseに「毎朝noteを巡回して、自分の人生に役立つポジティブな記事を1日1つ紹介して」と頼むとよい、と書いた。
+
+https://x.com/fladdict/status/2132762389863088226</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">深津 貴之 @fladdict</p><p class="qu"><a href="https://x.com/fladdict/status/2132762389863088226" target="_blank" rel="noopener">https://x.com/fladdict/status/2132762389863088226</a></p></div><button type="button" class="close" data-close="x5">閉じる</button>
+</div>
+<p>チャッピーやMuseに、「毎朝noteを巡回して、私の人生に役立つポジティブな記事を、1日に1つ紹介して」ってやると、良いぞ。</p>
+</article>
+<article id="a-x6" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>noteで月100万以上まで伸びる人</h1>
+<p class="meta"><span>Xのポスト</span>　<span>内向哲学 @notetetsugaku</span>　<span>2026年11月22日</span>　<span><a href="https://x.com/notetetsugaku/status/2124352606130851864" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x6">Xに投稿</button>
+<div class="draft" id="d-x6" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">noteで月100万以上まで伸びる人
+
+noteで月100万以上まで伸びる人は、とにかく書き、高速でPDCAを回し、さらに書き続ける。伸びない人は考える時間が長すぎる、として、最初の3か月で4000文字以上の記事を最低300本は書きたい、と書いている。
+
+https://x.com/notetetsugaku/status/2124352606130851864</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">内向哲学 @notetetsugaku</p><p class="qu"><a href="https://x.com/notetetsugaku/status/2124352606130851864" target="_blank" rel="noopener">https://x.com/notetetsugaku/status/2124352606130851864</a></p></div><button type="button" class="close" data-close="x6">閉じる</button>
+</div>
+<p>note月100万以上まで伸びる人は、</p>
+<p>・とにかく書く<br>・高速でPDCA回す<br>・さらに書き続ける</p>
+<p>そんな共通点があります。</p>
+<p>逆に伸びない人は考えている時間が長すぎます。</p>
+<p>コンセプトを練って、伸びている人を分析して、ノウハウ記事を買って…というのは良いのですが、実際に今月書いたのは2本だけ、という人が少なくありません。</p>
+<p>月100万までいく人は、初動では月100本は書きます。<br>とにかく物量をこなし、読者の反応を見て、「求められてる発信」を模索します。</p>
+<p>1年で月100万まで到達したいなら、最初の3ヶ月で4000文字以上の記事を最低300本は書きたいところです。</p>
+<p>量をこなした人にしか見えない世界があります。</p>
+<p>noteで生きていく↓</p>
+</article>
+<article id="a-x7" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>YouTubeリサーチで見ているポイント100個</h1>
+<p class="meta"><span>Xのポスト</span>　<span>みま @mima_youtube</span>　<span>2026年12月15日</span>　<span><a href="https://x.com/mima_youtube/status/2132773665968185520" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x7">Xに投稿</button>
+<div class="draft" id="d-x7" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">YouTubeリサーチで見ているポイント100個
+
+15チャンネルを立ち上げ5つ売却した運営者が、市場選び、伸びているチャンネル、サムネ、冒頭30秒、公開後の見方まで、リサーチで確かめる100項目を並べた。1チャンネルの立ち上げで約300チャンネルを見るという。
+
+https://x.com/mima_youtube/status/2132773665968185520</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">みま @mima_youtube</p><p class="qu"><a href="https://x.com/mima_youtube/status/2132773665968185520" target="_blank" rel="noopener">https://x.com/mima_youtube/status/2132773665968185520</a></p></div><button type="button" class="close" data-close="x7">閉じる</button>
+</div>
+<p>これまで15チャンネルを立ち上げて5つ売却し、いまも1人で10チャンネルを運営している僕が、YouTubeリサーチで見ているポイント100個を全部書きます。</p>
+<p>僕は1チャンネル立ち上げるのに、実際に300チャンネルほど見ています。</p>
+<p>正直、初心者の人はドン引きすると思います。<br>「そこまで見ないといけないの？」と感じるはずです。</p>
+<p>でも、感覚で始めて伸びるほど今のYouTubeは甘くありません。<br>逆にここを押さえれば、再現性高く勝てます。</p>
+<p>━━━━━━━━━━━━</p>
+<p>【1. 市場・ジャンル選定】</p>
+<p>1. 上位チャンネルの登録者数と月間再生数の分布<br>2. 「月間再生数×3 ＞ 直近3か月合計」の上昇気流ジャンルか<br>3. シークレットモードで履歴ゼロの「素のおすすめ」に出る話題<br>4. 検索フィルタ（今月・20分以上・視聴回数順）の上位勢<br>5. vidIQの検索ボリュームと競合性スコア（目安70以上）<br>6. 登録者100万人級の大手が寡占していないか<br>7. 逆に競合ゼロ（＝需要ゼロ）の市場になっていないか<br>8. クラウドワークスの外注募集数（資本が入るジャンルか）<br>9. 視聴者層の年齢と広告単価（シニア・ビジネス層は高め）<br>10. 1〜2か月の流行りで終わらず、1〜2年続けられる市場か</p>
+<p>【2. 伸びているチャンネル分析】</p>
+<p>11. 1本目の投稿日（古参でなく開設半年〜1年以内の後発か）<br>12. 開設半年以内で月間再生を大きく取る新規chが2つ以上あるか<br>13. 登録者数の3倍以上回っている動画が複数あるか<br>14. 一発屋の倍率に騙されず、直近10本の中央値が出ているか<br>15. 「沈んでいるch」がずらっと並んで飽和していないか<br>16. 沈んでいるchの「人気順1位」に隠れた意外な切り口<br>17. 使っている音声（ゆっくり・AI音声・リアルボイス等）<br>18. 自分やAIの体制で同じ品質を量産できる再現性があるか<br>19. 投稿頻度（週何本か）と1本あたりの尺のバランス<br>20. 同ジャンルで「勝っているch」と「負けているch」の差</p>
+<p>【3. 海外リサーチ・差別化設計】</p>
+<p>21. シークレット＋言語English・場所アメリカで伸びてる動画はあるか<br>22. 英語圏で数百万再生なのに日本にまだ少ない構成の型<br>23. 文化や前提の差で日本にそのまま持ち込めない要素はなにか<br>24. 海外サムネの構図を日本語向けに落とし込める余地があるか<br>25. 最新のAI表現（画像・動画・音声）で新しく作れる切り口があるか<br>26. 別ジャンルで当たった型×別ターゲットの掛け算ができるか<br>27. 既存chと並べたとき、視聴者が違いを説明できるか<br>28. サムネ・編集・切り口のどれで明確に世界観を分けるか<br>29. 企画・台本・編集の型を借りる際、1要素に2ch混ぜないか<br>30. ショートで認知を取り、長尺で収益を積む二軸が組めるか(※相性良し悪しあり)</p>
+<p>【4. 企画・ネタ設計】</p>
+<p>31. 演者の力ではなく「テーマの力」で再生が回っているか<br>32. トレンド企画・定番企画・検索企画のバランス<br>33. 1〜2か月かけて後伸びする「情報量特化のエース企画」<br>34. 立ち上げ最初の5本で試す「切り口のバリエーション」<br>35. 弱いテーマを単体にせず、広い企画に混ぜて活かせないか<br>36. 公開する数週間先の季節・イベント・制度変更に合うか<br>37. 1つの広い検索語から関連キーワードが10〜20個広がるか<br>38. 同テーマで伸びた動画と伸びなかった動画の切り口の差<br>39. 自chや競合の「直近3か月トップ3」から横展開できるか<br>40. 企画の時点で「視聴者が見る理由」を1行で言えるか</p>
+<p>【5. サムネイル設計】</p>
+<p>41. 大量に並んだ状態で0.2秒以内に何の話か伝わるか<br>42. 伝えたい要素を欲張らず、1つに絞って大きく置けるか<br>43. スマホの小さい画面でも文字が潰れずに読めるか<br>44. 他社サムネと横に並べ、文字サイズや色味で負けないか<br>45. サムネで感情を動かし、タイトルと役割が被っていないか<br>46. チャンネル全体で色味や配置の世界観が統一されているか<br>47. 人物やキャラの表情・矢印などで視線誘導ができているか<br>48. 背景に抜け感があり、ごちゃごちゃして見づらくないか<br>49. 常識を裏切る期待や損得のフックがちゃんと入っているか<br>50. 見飽きられた「〇選」「完全攻略」だけで終わっていないか</p>
+<p>【6. タイトル・検索・導線】</p>
+<p>51. 狙う視聴者が検索窓に打つキーワードが入っているか<br>52. 抽象語ではなく、悩みに直結する具体ワードを選べているか<br>53. スマホで途切れない前半15〜20字に一番強いフックがあるか<br>54. 【】や数字の使い方がくどくなく、一目で意味が入るか<br>55. サムネに書いたフレーズをそのまま繰り返していないか<br>56. クリックだけ狙って中身とズレる「釣り」になっていないか<br>57. 概要欄の冒頭や固定コメントで次の動画へ誘導しているか<br>58. 再生リストが整理されていて、チャンネル内回遊が起きるか<br>59. ターゲット層がYouTubeを開く時間帯に合わせて出しているか<br>60. テレビ画面で見る層か、スマホで見る層かの前提が合うか</p>
+<p>【7. 視聴者心理・コメント欄】</p>
+<p>61. 「感動した」「役立った」コメントの裏にある視聴者の本音<br>62. 多くの人が共感している日常のモヤモヤや痛み<br>63. 批判やツッコミが入っている箇所（＝そのまま改善の種）<br>64. 「〇〇についても知りたい」という要望コメントの内容<br>65. 質問コメントに隠れた、既存動画が説明し切れていない穴<br>66. 視聴者が普段使っているリアルな口癖や言葉遣い<br>67. コメント欄が議論で盛り上がっている動画の共通点<br>68. 知恵袋・X・Amazonレビューに書かれている生の不満と悩み<br>69. 書店・雑誌の表紙・テレビ欄で繰り返し使われる見出し<br>70. 普段の自分が風呂や移動中に見てしまう視聴習慣との重なり</p>
+<p>【8. 台本・冒頭30秒・構成】</p>
+<p>71. 冒頭1文目で挨拶を省き、問いや場面から入っているか<br>72. 冒頭30秒以内に、サムネとタイトルの約束に触れているか<br>73. 冒頭1分以内で「最後まで見る理由」を示せているか<br>74. 今の5分を終えるとき、次の5分が気になる引きがあるか<br>75. 知識だけでなく、共感や心地よさ（情緒的価値）があるか<br>76. 1文が長すぎず、耳で聞いてスッと頭に入るリズムか<br>77. 専門用語や数字が、身近な大きさに噛み砕かれているか<br>78. 中盤（7〜8分あたり）のだれやすい位置に展開の変化があるか<br>79. 尺を水増しせず、価値のある長さでテンポよく終わるか<br>80. 最後のまとめから関連動画へ自然に繋げるエンディングか</p>
+<p>【9. 画面・編集・音声設計】</p>
+<p>81. 同じ静止画を10〜15秒以上放置して紙芝居になっていないか<br>82. 3〜5秒ごと（一文ごと）にカットや視点が動いているか<br>83. ゆっくりズーム・パンチイン・黒フェード等が型化されているか<br>84. テロップが単語の途中で変な改行にならず文節で切れるか<br>85. 装飾を盛りすぎず、要点だけ色とサイズでパッと抜けるか<br>86. ナレーション速度が視聴者層に合うか（シニアはゆっくり等）<br>87. ナレーションにチャンネル独自の人格や語り口が乗るか<br>88. BGMが場面の感情に合っていて、声を邪魔しない音量か<br>89. 重要セリフ前の「BGM 1秒抜き」など音で緩急をつけているか<br>90. 効果音の種類と頻度がうるさすぎず、ルール化されているか</p>
+<p>【10. 収益化リスク・AI活用・改善】</p>
+<p>91. 静止画スライド中心の「量産型」判定を受ける作りでないか<br>92. 他人の素材や転載頼みで著作権・肖像権リスクが高くないか<br>93. 健康・金融・法律などセンシティブ領域の規約を踏まないか<br>94. 事件・戦争・過激表現など広告制限がつく題材を避けるか<br>95. 広告収益だけでなくBGM著作権収益など伸びしろがあるか<br>96. 複数ch運営時にGoogleアカウントを分けて関連停止を防ぐか<br>97. AIに任せる「一覧化・転記」と人間の「中身確認」の線引き<br>98. 公開初日でなく、2〜3日目のリアルタイム推移で見ているか<br>99. アナリティクスを「クリック率→維持率→流入比」の順で見るか<br>100. ダメだったchもシートに残し「やらないルール」を決めるか</p>
+<p>━━━━━━━━━━━━</p>
+<p>正直、これを最初から全部やっている人はほぼいません。<br>99%の人は10個もチェックせずに、感覚で動画を出して消耗しています。</p>
+<p>でも、この「面倒くささ」こそが一番の参入障壁です。</p>
+<p>今はAIで一覧化や下調べを何倍も速くできるようになりましたが、「何を見て、どう判断するか」の基準を知っているかどうかで結果は10倍変わります。</p>
+<p>まずはこの100個を保存して、立ち上げや企画に詰まったときのチェックリストとして使ってみてください。</p>
+<p>このリサーチをAIで自動化して、1人で10チャンネル回している具体的な仕組みや最新ノウハウは、プロフィールの固定ポストから入れる無料オープンチャットで共有しています。本気で伸ばしたい方はのぞいてみてください。</p>
+</article>
+<article id="a-x8" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>Museにお願いしてること100個</h1>
+<p class="meta"><span>Xのポスト</span>　<span>朝霧あき @asagiri_aki_p</span>　<span>2026年11月28日</span>　<span><a href="https://x.com/asagiri_aki_p/status/2126617260043182461" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x8">Xに投稿</button>
+<div class="draft" id="d-x8" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">Museにお願いしてること100個
+
+予定の組み立て、行動ログ、通院の持ち物確認など、投稿者がAIのMuseに頼んでいることを100個、番号付きで並べたポスト。
+
+https://x.com/asagiri_aki_p/status/2126617260043182461</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">朝霧あき @asagiri_aki_p</p><p class="qu"><a href="https://x.com/asagiri_aki_p/status/2126617260043182461" target="_blank" rel="noopener">https://x.com/asagiri_aki_p/status/2126617260043182461</a></p></div><button type="button" class="close" data-close="x8">閉じる</button>
+</div>
+<p>私がMuseにお願いしてること100個</p>
+<p>1. 朝、その日の予定を確認して1日の流れを組む<br>2. カレンダーを「予定」ではなく「行動ログ」として記録し直す<br>3. 予定を30分単位に切り直して見やすくする<br>4. 活動を9カテゴリに色分けして自動分類<br>5. 明日の午前に外出がある日は、前夜にリマインド<br>6. 通院日の朝に「診察券・保険証を持った？」と確認<br>7. 通院時に前の領収書など持参物がある日は、それもセットで知らせる<br>8. 電話予約が必要な用事の前にリマインド<br>9. 図書館の返却期限を前日に知らせる<br>10. 図書館の予約取り消し忘れを防ぐリマインド<br>11. イベントや公募の申込期限を監視<br>12. 限定グッズの注文期限を前日に知らせる<br>13. 1日3回の気分記録、未入力なら声をかける<br>14. 気圧の急降下を予測して「今日は頭痛注意日」と朝に知らせる<br>15. 歩数・運動・睡眠をスマホ連携で自動集計<br>16. 気分・活動・生産性をスコア化して1つの指標に統合<br>17. 習慣チェックリスト（朝・昼・夜のルーティン）を管理<br>18. 習慣のチェック漏れを夕方にそっと確認<br>19. コーヒーの杯数を数えて、上限に達したら止める<br>20. スマホのロック解除回数を週次で記録して振り返る<br>21. 食事を記録すると栄養素を自動で推定・集計<br>22. 毎日飲むサプリ類は固定メニューとして自動記録<br>23. 飽和脂肪酸や塩分が上限を超えたら内訳を出す<br>24. 増量目標に合わせた1日のカロリー・たんぱく質目標を管理<br>25. マラソン大会のエントリー開始・締切を毎月ウォッチ<br>26. 大会までのステップレースのカレンダーを維持<br>27. 曜日ごとの家事を毎朝リマインド（シーツ洗濯、トイレ掃除など）<br>28. ゴミ出しの曜日を当日に知らせる<br>29. 月1回の冷蔵庫掃除を月初にリマインド<br>30. 買い物リストを店ごとにタグ管理<br>31. 週1回、生協の買い物チェックの時間を知らせる<br>32. 家計簿の明細取り込みを月3回、決済手段ごとにリマインド<br>33. 保有株の株価と材料を毎朝レポート<br>34. 決算発表などの株価イベントだけを夕方チェック<br>35. 住宅ローン金利のニュースをウォッチして要約<br>36. 資産配分が目標比率からズレていないか定期チェック<br>37. サブスクとメンバーシップは更新前日に「続ける？」と必ず聞く<br>38. 解約したサブスクを記録して、リマインドから外す<br>39. 年金・保険の手続きと支払い期限を管理<br>40. 確定申告に向けた経費のルールを整理して保持<br>41. 電子マネーの残高の使い切りを週次でリマインド<br>42. 使っている銀行の金利情報だけを選んで届ける<br>43. ニュースフィードの新着を2時間ごとにチャットへ転送<br>44. 追っているブログとnoteのRSS新着を毎朝チェック<br>45. Instagramのフォロー欄から本とイベントの情報だけ抽出<br>46. 競馬はG1がある週末だけ知らせる（平場は無視）<br>47. 障害者手帳で無料になる施設開放を、当日の朝に提案<br>48. 満席のツアーの再募集を月2回チェック<br>49. 文学賞の公募情報を週1回チェック<br>50. 経済指標の速報を、自分のローンへの影響つきで要約<br>51. note記事の構成案を一緒に作る<br>52. 記事が公開されたら検知して記録<br>53. Xの投稿ネタ出しと下書きづくり<br>54. Threadsの運用代行（案を出す→本人が直す→予約投稿）<br>55. SNSの投稿は夜の時間帯に、間隔を空けて分散予約<br>56. SNSの返信をチェックし、荒らし系は知らせずに処理<br>57. 読書日記の素材（読んだ本・論文）を整理<br>58. 作詞のストックを管理<br>59. 小説の設定の矛盾探し（整合性チェック専門）<br>60. 記事用の図解をスライドで作成<br>61. 並行プロジェクト全部の管理表を維持<br>62. 週次レビューで「次の一手」を1つだけ提示<br>63. 思いついたアイデアを端から捕獲して仕分け・在庫化</p>
+<p>64. 読んだ本の感想の壁打ち相手<br>65. 研究テーマの論文リストを作成（無料で読めるリンク優先）<br>66. 欲しい本の古本在庫と最安値を調査<br>67. 「引用の孫引き率」のようなメタ研究まで掘って調べる<br>68. 単語帳アプリの学習方式（やり方自体）を一緒に決めて記録<br>69. 語彙学習の進捗を週1回チェックイン<br>70. 苦手な同時代史を「対応表」にして学ぶ相談<br>71. 原文で読む本と翻訳で済ます本の仕分け相談<br>72. メールを仕分けして要点だけ届ける<br>73. ニュースレターは使える情報だけ自分の言葉で要約<br>74. メールで来た指示にはメールで返信する（チャットで済ませない）<br>75. 返信文や申し込み文の下書きを作成<br>76. 行政手続きの手順と必要書類を事前に調べる<br>77. サービスの利用規約を「自分の使い方はOKか」で調査・要約<br>78. 時間のかかる調査は報告書形式で納品<br>79. 旅行のしおりを作成（交通・宿・食事を1枚に）<br>80. 旅先の天気を調べて折り畳み傘や防寒の要否を判断<br>81. 行きたい喫茶店の営業時間とモーニング時間を事前確認<br>82. 予約確認メールを読んで金額と条件を検証<br>83. 旅行記の素材集め（紙もの収集など）を声かけ<br>84. フェスの予習として出演アーティストの動画を毎朝1組ずつ配信<br>85. 遠征ライブの宿の価格と空きをチェック<br>86. お金の不安を「維持ライン」という数字に落として試算<br>87. サブスクの継続・解約の判断材料を並べる<br>88. AIツールの乗り換え検討に必要な情報を集める<br>89. 頭の中の考えをメモ化してファイルに保存<br>90. 一度決めたルールは「生活マニュアル」に書き足して共有<br>91. 迷ったときは選択肢と比較軸を提示<br>92. 自分で計算した数字を検算して、ズレたら指摘<br>93. その日の出来事を日記ファイルに1日5回自動追記<br>94. 「書く・読む」時間をカレンダーから拾って生産性ポイント化<br>95. 日記に書くこと・書かないことの記録ルールを管理<br>96. スマホの写真をSSDへ逃がすバックアップを四半期ごとにリマインド<br>97. パスワード移行プロジェクトの進捗管理<br>98. 情報漏えいの通知メールが来たら影響範囲を整理<br>99. 1日の優先順位は「運動→読書→日記→暗記」の型で提示<br>100. 中途覚醒してしまった朝は、無理に寝かせず予定を組み直す</p>
+</article>
+<article id="a-x9" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>読んだ本は、全部記録しろ</h1>
+<p class="meta"><span>Xのポスト</span>　<span>長倉顕太 @forest_nagakura</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/forest_nagakura/status/2132943960351912401" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x9">Xに投稿</button>
+<div class="draft" id="d-x9" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">読んだ本は、全部記録しろ
+
+読んだ本は、タイトルと一言の評価を書き、慣れたら時間と感想を足して全部記録する。数年分たまると積み上げが見えて、自信が生まれるという。
+
+https://x.com/forest_nagakura/status/2132943960351912401</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">長倉顕太 @forest_nagakura</p><p class="qu"><a href="https://x.com/forest_nagakura/status/2132943960351912401" target="_blank" rel="noopener">https://x.com/forest_nagakura/status/2132943960351912401</a></p></div><button type="button" class="close" data-close="x9">閉じる</button>
+</div>
+<p>読んだ本は、全部記録しろ。</p>
+<p>・タイトルを書く<br>・一言だけ評価をつける<br>・慣れたら、時間と感想を足す</p>
+<p>数年分たまると、「これだけやってきた」が目に見える。<br>自信は、積み上げが見えたときに生まれる。</p>
+</article>
+<article id="a-x10" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>10年腐らない本5冊</h1>
+<p class="meta"><span>Xのポスト</span>　<span>Saki @Saki_reset</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/Saki_reset/status/2133130762996342840" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x10">Xに投稿</button>
+<div class="draft" id="d-x10" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">10年腐らない本5冊
+
+AI時代でも10年腐らない本として、人生の地図、審美眼、意思決定、時間の使い方、健康の5冊を挙げ、まず最初の1冊から読もうと勧めている。
+
+https://x.com/Saki_reset/status/2133130762996342840</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">Saki @Saki_reset</p><p class="qu"><a href="https://x.com/Saki_reset/status/2133130762996342840" target="_blank" rel="noopener">https://x.com/Saki_reset/status/2133130762996342840</a></p></div><button type="button" class="close" data-close="x10">閉じる</button>
+</div>
+<p>AI時代でも逆算した10年腐らない本5冊</p>
+<p>・LIFE 人生の経営戦略（人生の地図）<br>・世界のエリートはなぜ「美意識」を鍛えるのか（審美眼）<br>・ファスト＆スロー（意思決定）<br>・デジタルミニマリスト（時間の使い方）<br>・運動脳（健康）</p>
+<p>まず最初の1冊から読んでみよう<br><a href="https://note.com/saki_reset/n/nd2823af87848" target="_blank" rel="noopener">https://note.com/saki_reset/n/nd2823af87848</a></p>
+</article>
+<article id="a-x11" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>AIで疲弊した人が脱落していく</h1>
+<p class="meta"><span>Xのポスト</span>　<span>Kazuki Fujisawa @kazu_fujisawa</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/kazu_fujisawa/status/2133066667592913000" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x11">Xに投稿</button>
+<div class="draft" id="d-x11" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">AIで疲弊した人が脱落していく
+
+AIで多くの人が忙しくなり疲弊している。あと1、2年で疲弊した人が脱落し、最後まで走り抜いた人だけが大きな実りを手にする、競争はさらに激しくなる、と書いた。
+
+https://x.com/kazu_fujisawa/status/2133066667592913000</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">Kazuki Fujisawa @kazu_fujisawa</p><p class="qu"><a href="https://x.com/kazu_fujisawa/status/2133066667592913000" target="_blank" rel="noopener">https://x.com/kazu_fujisawa/status/2133066667592913000</a></p></div><button type="button" class="close" data-close="x11">閉じる</button>
+</div>
+<p>AIでめちゃくちゃ忙しくなり、多くに人たちが疲弊しています。そして、あと、１、２年もしたら疲弊した人たちが脱落していく。最後まで走り抜き、生き残った人たちだけが、その大きな実りを手にするのです。競争はさらに激烈になっていきます。みんな、がんばろう！</p>
+</article>
+<article id="a-x12" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>7年前から本質的なことしか言ってない</h1>
+<p class="meta"><span>Xのポスト</span>　<span>いしかわゆき（ゆぴ） @milkprincess17</span>　<span>2026年12月16日</span>　<span><a href="https://x.com/milkprincess17/status/2133044886920454562" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x12">Xに投稿</button>
+<div class="draft" id="d-x12" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">7年前から本質的なことしか言ってない
+
+「我ながら7年前から本質的なことしか言ってないわたしすごい」と、自分のnoteのマガジンへのリンクを添えたポスト。
+
+https://x.com/milkprincess17/status/2133044886920454562</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">いしかわゆき（ゆぴ） @milkprincess17</p><p class="qu"><a href="https://x.com/milkprincess17/status/2133044886920454562" target="_blank" rel="noopener">https://x.com/milkprincess17/status/2133044886920454562</a></p></div><button type="button" class="close" data-close="x12">閉じる</button>
+</div>
+<p>我ながら7年前から本質的なことしか言ってないわたしすごい</p>
+<p><a href="https://note.com/milkprincess17/m/m6671d57094b7" target="_blank" rel="noopener">https://note.com/milkprincess17/m/m6671d57094b7</a></p>
+<img src="[B64]" alt="">
+</article>
+<article id="a-x13" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>note内集客を攻略する</h1>
+<p class="meta"><span>Xのポスト</span>　<span>やまだ @yamada_noter</span>　<span>2026年12月15日</span>　<span><a href="https://x.com/yamada_noter/status/2132589011931992323" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x13">Xに投稿</button>
+<div class="draft" id="d-x13" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">note内集客を攻略する
+
+noteを伸ばしたいなら「note内集客」を攻略したほうがいい、というポスト。ビッグワードで検索上位に出る記事を書き、タイトルを考え、一次情報を詰め込む。過去の記事があとから読者を連れてくる、という。
+
+https://x.com/yamada_noter/status/2132589011931992323</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">やまだ @yamada_noter</p><p class="qu"><a href="https://x.com/yamada_noter/status/2132589011931992323" target="_blank" rel="noopener">https://x.com/yamada_noter/status/2132589011931992323</a></p></div><button type="button" class="close" data-close="x13">閉じる</button>
+</div>
+<p>これはマジやねんけど、noteを伸ばしたいなら「note内集客」を攻略した方がいい。</p>
+<p>Xで毎日ポストする。フォロワーを増やす。交流を頑張る。</p>
+<p>もちろん、どれも大切です。</p>
+<p>でも、それだけでは自分が動き続けないと集客できません。</p>
+<p>僕がnoteメンバーシップを300名以上まで伸ばせた理由のひとつは、note内集客を回してきたこと。</p>
+<p>じゃあ、何をすればいいのか。</p>
+<p>答えはシンプル。</p>
+<p>ビッグワードで検索上位に出てくる記事を書くこと。</p>
+<p>たとえば「副業」「節約」「働き方」といった、多くの人が検索するテーマ。</p>
+<p>ただし、競合が多いので簡単ではありません。</p>
+<p>そこで大切なのが2つ。</p>
+<p>①タイトルを徹底的に考える</p>
+<p>読者が検索する言葉を入れながら、思わずクリックしたくなるタイトルにする。</p>
+<p>②一次情報を詰め込む</p>
+<p>自分の経験、実績、失敗、そこから得た学びを書く。</p>
+<p>AIで誰でも平均点の文章が書ける時代だからこそ、ほかの人には書けない情報が大事なんよね。</p>
+<p>そして、ここからが重要。</p>
+<p>検索上位に入った記事は、公開から時間が経っても新しい読者との出会いを生んでくれる可能性があります。</p>
+<p>毎日SNSで宣伝しなくても、過去に書いた記事が働いてくれる。</p>
+<p>これがnoteの強みです。</p>
+<p>もちろん、いきなりビッグワードで上位を取るのは難しい。</p>
+<p>最初は「副業会社員」のように、少しずらしたキーワードから狙うのもあり。</p>
+<p>小さな検索需要を拾いながら、徐々に大きな市場へ広げていく。</p>
+<p>SNSで人を集めるだけじゃなく、note自体に人が集まる仕組みをつくる。</p>
+<p>これが大事なんです。</p>
+<p>せっかく時間をかけて書くなら、公開した日だけ読まれる記事より、1年後も3年後も読まれる記事を積み上げたい。</p>
+<p>noteを単なる投稿場所ではなく、集客してくれる資産として育てていきましょう。</p>
+<h2>引用しているポスト</h2>
+<p>ふくり @Fukuriwork　2026年12月15日</p>
+<p>朝起きて衝撃だったのですが……</p>
+<p>先日出した「仕事辞めた」の記事が<br>60万件以上あるビックワード<br> #働き方 のタグで人気1位になりました😳</p>
+<p>たくさんのスキやコメントが<br>新しい一歩を進む勇気になっています。<br>いつも本当にありがとうございます🙇</p>
+<p><a href="https://x.com/Fukuriwork/status/2132588076941901917" target="_blank" rel="noopener">https://x.com/Fukuriwork/status/2132588076941901917</a></p>
+</article>
+<article id="a-x14" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>noteの書き出し10の型</h1>
+<p class="meta"><span>Xのポスト</span>　<span>やまだ @yamada_noter</span>　<span>2026年12月15日</span>　<span><a href="https://x.com/yamada_noter/status/2132575353260667217" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x14">Xに投稿</button>
+<div class="draft" id="d-x14" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">noteの書き出し10の型
+
+noteは1行目で読まれるかが決まる、として、「今日は◯◯について書きます」から始めていた頃の自分に教えたい書き出しの10の型を画像で並べたポスト。
+
+https://x.com/yamada_noter/status/2132575353260667217</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">やまだ @yamada_noter</p><p class="qu"><a href="https://x.com/yamada_noter/status/2132575353260667217" target="_blank" rel="noopener">https://x.com/yamada_noter/status/2132575353260667217</a></p></div><button type="button" class="close" data-close="x14">閉じる</button>
+</div>
+<p>noteは、1行目で読まれるかが決まります。</p>
+<p>「今日は◯◯について書きます」<br>から始めていたころの僕に教えたい、<br>書き出しの10の型。</p>
+<p>次の記事で、1つだけ使ってみてください。</p>
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+<img src="[B64]" alt="">
+</article>
+<article id="a-x15" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>X収益化「視座が低い」</h1>
+<p class="meta"><span>Xのポスト</span>　<span>StudioYebisu @studio_yebisu</span>　<span>2026年12月3日</span>　<span><a href="https://x.com/studio_yebisu/status/2128271495998865592" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x15">Xに投稿</button>
+<div class="draft" id="d-x15" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">X収益化「視座が低い」
+
+8日で収益化した投稿者が、X収益化を目指す人は視座が低い、過程と目的を履き違えるな、と書く。トレンドや伸びる型は拡声器にすぎず、薬に飲まれて道具に使われるのが一番ダサいという。
+
+https://x.com/studio_yebisu/status/2128271495998865592</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">StudioYebisu @studio_yebisu</p><p class="qu"><a href="https://x.com/studio_yebisu/status/2128271495998865592" target="_blank" rel="noopener">https://x.com/studio_yebisu/status/2128271495998865592</a></p></div><button type="button" class="close" data-close="x15">閉じる</button>
+</div>
+<p>8日で収益化した私から、X収益化を目指すすべての者に告げる。</p>
+<p>視座が低い。<br>過程と目的を履き違えるべからず。</p>
+<p>一つ問うてみたい、「私はお金が欲しくて、活動してます！」そんなやつの発信する情報を知りたいか？<br>そんなやつの作るアプリを買いたいか？</p>
+<p>答えは明白だ。誰も見向きもしない。</p>
+<p>画面の向こうにいる人間は、お前が思っている以上に敏感だ。<br>「これでインプレッションを稼ごう」「このトレンドに乗れば小銭が落ちる」「それっぽいことを書いておけばフォロワーが増える」——その卑しい下心は、行間から、言葉の選び方から、そしてプロダクトの細部から、隠しようもなく滲み出る。</p>
+<p>白状すると、私自身もこういったムーブをする時はある。<br>だがそれは用法用量を意図的にコントロールしている。</p>
+<p>トレンドに乗ることも、伸びる型を使うことも、それ自体はただの「戦術」であり「拡声器」に過ぎない。<br>劇薬と同じだ。使い手側に明確な設計図と覚悟があれば、自分の本当に届けたい作品や思想を遠くまで運ぶための強力な推進剤になる。</p>
+<p>致命的なのは、その薬に「飲まれる」ことだ。</p>
+<p>中身が空っぽのまま、アルゴリズムという飼い主に尻尾を振り、目先のインプレッションというエサを乞い続ける。気づけば「自分が何を伝えたいか」「何を作りたいか」ではなく、「次に何を言ったら伸びるか」しか考えられなくなる。</p>
+<p>道具を使っていたはずが、いつの間にか道具に使われている。それが一番ダサい。</p>
+<p>もう一度言う。目的と手段を履き違えるな。<br>手段が目的になったら人間は終わりだ。</p>
+<p>お金が欲しかったんだったら、今すぐ適当な情報商材を作って販売すればいい。</p>
+<p>だが私は軽蔑するね。<br>金に取り憑かれた人生、何が面白いんだ？</p>
+<p>通帳の数字を増やすためだけに魂を売り、誰の心にも残らないゴミを量産し、自分の知性も感性もすり減らしていく。そんな生き方のどこに誇りがある。</p>
+<p>目を覚ませ。<br>収益とは「目的」ではない。圧倒的な価値提供や、狂気じみた熱量の先にある「結果」であり、単なる「副産物」に過ぎない。</p>
+<p>本当に人の心を動かし、結果として大きな富を生み出す人間は、見ている景色が違う。<br>「この技術が面白すぎるから、誰かに伝えずにはいられない」<br>「世の中のこの不便が許せないから、自分で理想のツールを作ってやる」<br>「自分が一番見たい世界を、自分の手で形にする」<br>「正しいAI情報を発信して、日本の国力を上げる」</p>
+<p>そこにあるのは、純粋な偏愛であり、課題に対する執念であり、譲れない美学であり、強烈な自己愛であり、他者愛であり、同時に世界に対して燃えたぎる怒りだ。</p>
+<p>だからこそ、たまに見せる計算高さすら「自分の表現を届けるための戦略」として機能し、言葉にもプロダクトにも魂が宿る。</p>
+<p>だが、もっと根源的な話をしよう。</p>
+<p>完璧である必要などない。聖人君子である必要もない。人間誰しも欲はあるし、未熟な部分も抱えている。<br>私なんて大した技術のないハリボテのような蝋人形だよ。</p>
+<p>必要なことは、たとえ足りずとも、本質的人間として、世界のため、日本のため、より良き人間であろうと目指し続けるかどうかだ。<br>毎日毎日、悲観に流れそうになる自分自身を奮い立たせる必要があるんだよ。男の子だろ。</p>
+<p>その一本の芯があるか、ないか。すべてはそこで決まる。<br>目先の数万円のインプレッション収益をゴールに置いた瞬間、お前の成長は止まり、魂は腐る。</p>
+<p>視座を上げろ。<br>Xは小銭を拾う場所ではない。自分の思想を試し、自分の作品を世に問い、この国や世界を少しでも前に進めるための「戦場」だ。</p>
+<p>アルゴリズムに飼われるな。アルゴリズムを使い倒せ。<br>金を追うな。価値を掘れ。より良き人間を目指し続けろ。</p>
+<p>その生き様を貫き、圧倒的な『個』を磨き上げたとき、金など追わずとも、向こうから勝手に押し寄せてくる。</p>
+<p>っていうポストしてる人間の作ってるもの、エロゲなんだけど。なんじゃこいつ。</p>
+</article>
+<article id="a-x16" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>黒瀬流　飲食店集客術5ステップ</h1>
+<p class="meta"><span>Xのポスト</span>　<span>黒瀬 @kurose_2022</span>　<span>2024年8月5日</span>　<span><a href="https://x.com/kurose_2022/status/1820341397079367777" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x16">Xに投稿</button>
+<div class="draft" id="d-x16" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">黒瀬流　飲食店集客術5ステップ
+
+全店舗黒字の飲食店経営者が、自分の集客術を5ステップで紹介。まずはSNS、地図、グルメサイトなど全部やり、SNSを極め、効果を検証していく。
+
+https://x.com/kurose_2022/status/1820341397079367777</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">黒瀬 @kurose_2022</p><p class="qu"><a href="https://x.com/kurose_2022/status/1820341397079367777" target="_blank" rel="noopener">https://x.com/kurose_2022/status/1820341397079367777</a></p></div><button type="button" class="close" data-close="x16">閉じる</button>
+</div>
+<p>【黒瀬流、飲食店集客術5ステップ】<br>飲食店経営者の皆さん、集客､､､悩んでますよね。今回は私オリジナルの、飲食店全店舗黒字である黒瀬流集客術を5つのステップで紹介します。あんまり言いたくないですし、当たり前のことすぎるので恐縮ですが参考になったなという方はRTいただけるととても嬉しいです🙏<br>学校の方は聞いた事あると思いますがリマインドと思ってみてください😊</p>
+<p>1. まずは全部やる。とにかくやる。<br>SNS、Google Maps、Yahoo!検索、グルメサイト（食べログ、ホットペッパー、ぐるなび）、PRサイト、まとめサイト、チラシ配布など、できることは全部かたっぱしから本気でやります。<br>理由は簡単、やってみないと効果がわからないから。<br>エリアによって効果的な方法は違うので、まずは試してみることが大切です。九州は食べログよりぐるなびがあたる　とかやってみないとわからないことが多すぎるんです。</p>
+<p>2. SNSを極める<br>予算が限られている場合は、 SNS、特にInstagramに注力しましょう。プロに任せる場合はシナジーをより大きくする為、Instagramのみならず、TikTok、X（旧Twitter）も始めます。<br>毎日の投稿、いいね回り、DMを使ったマイクロインフルエンサー誘致が効果的。これは若いスタッフに任せるのがおすすめ！ SNS慣れで、写真の撮り方が全然違います。<br>けどやっぱりプロに任せるのがおすすめですね。餅は餅屋。専門家に頼むのが1番早く効果が出ます。<br>効果が出れば、うちだと集客の1/3〜1/2がSNS経由です。</p>
+<p>3. 効果を検証<br> SNSを始めたは良いものの、効果を測定せず、「ただやっている」方が非常に多いです。（そもそも始めてもいない人が多いですが）。1番大事な事は、投稿の成果確認です。「やった」事だけに満足してる人が多いですが、目的は集客なのでそれではいけません。<br>毎週SNSの数値をチェック。リーチ数、来店数をしっかり追跡します。グルメサイトは月次で代理店から数字を出してもらいましょう。<br>多くの店がここをサボっているので、ここを押さえれば一気に差がつきます！</p>
+<p>4. SNS映えする商品開発<br>新規顧客獲得のために、SNSで映える商品開発をします。<br>自社のフィードで試し、反応が良ければメガインフルエンサーに依頼。<br>そこでもらったフィードバックを元に改善を重ねます。<br>月30人以上のマイクロインフルエンサー（フォロワー2,000〜10,000人）を無料招待するのもおすすめです。</p>
+<p>5. 広告費は惜しまない<br>多くの飲食店は広告費を使わない傾向にありますが、これは大きな間違い。<br>初期は月100万円程度の予算を組んでみましょう。<br>広告効果がなかったという方は、そもそもしっかりと広告費をかけていないです。「少額で効果なし」では意味がありません。広告費を盛り込んだ予算組みが重要です。</p>
+<p>最後に大切なのは、PDCAサイクルを回し続けること。<br>時代やエリアによって効果的な方法は変わるので、常に検証と改善を繰り返すことが非常に大切です。<br>僕は見ていただいた通り、当たり前のことしかやっていませんが、この5ステップを実践すれば、あなたの店の集客力も確実にアップするかと。<br>参考になったらRTお願いします🙏</p>
+</article>
+<article id="a-x17" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>飲食店はSNSだけでは売れない</h1>
+<p class="meta"><span>Xのポスト</span>　<span>黒瀬 @kurose_2022</span>　<span>2026年1月28日</span>　<span><a href="https://x.com/kurose_2022/status/2016320757094351075" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x17">Xに投稿</button>
+<div class="draft" id="d-x17" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">飲食店はSNSだけでは売れない
+
+飲食店はSNSをやっただけでは売れない。SNSでリーチが取れそうな商品を開発し、そのうえで適切に運用する。この2つが要る、と書いている。
+
+https://x.com/kurose_2022/status/2016320757094351075</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">黒瀬 @kurose_2022</p><p class="qu"><a href="https://x.com/kurose_2022/status/2016320757094351075" target="_blank" rel="noopener">https://x.com/kurose_2022/status/2016320757094351075</a></p></div><button type="button" class="close" data-close="x17">閉じる</button>
+</div>
+<p>わかってない人多いから何度も言うけど飲食店はSNSやっただけじゃ売れないからね！</p>
+<p>1、SNS上でリーチ数取れそうな商品開発する<br>2、その上で適切な運用をする</p>
+<p>これ2つやらないと意味ないよ💦<br>SNS運用代行の会社に騙されてる人多すぎ😭<br>ほとんどが2しかやってない。<br>2のやり方も怪しいと多いw</p>
+</article>
+<article id="a-x18" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>AIで「仕事を奪われるか占い」を作った内幕</h1>
+<p class="meta"><span>Xのポスト</span>　<span>川邊健太郎 @dennotai</span>　<span>2026年12月15日</span>　<span><a href="https://x.com/dennotai/status/2132613418792386762" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x18">Xに投稿</button>
+<div class="draft" id="d-x18" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">AIで「仕事を奪われるか占い」を作った内幕
+
+川邊健太郎の連載「AIソロプレナー珍道中30」。AIと一緒に作ったWebサービス「仕事を奪われるか占い」の内幕を書いた記事。
+
+https://x.com/dennotai/status/2132613418792386762</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">川邊健太郎 @dennotai</p><p class="qu"><a href="https://x.com/dennotai/status/2132613418792386762" target="_blank" rel="noopener">https://x.com/dennotai/status/2132613418792386762</a></p></div><button type="button" class="close" data-close="x18">閉じる</button>
+</div>
+<p>ここ数回の珍道中は、知能爆発や宇宙開拓など、かなりスケールの大きな話が続きました。 今回は久しぶりに、地に足のついた話です。 実は直近でAIと一緒にあるWebサービスを作っていました。</p>
+<h2>その名も 「ブルジョブ占い」。</h2>
+<p>いくつかの質問に答えると、今の仕事の「AI危険度」と、AI時代でも人手が足りない現場や対人の仕事のうち、自分に向いていそうなものを占って くれる。 結果を見たあとは、AIの案内役にそのまま仕事の悩みを相談できる。 そんなサービスです。</p>
+<p>つまり、 AIに仕事を奪われるかどうかの占いを、AIに作ってもらったわけです。 冷静に考えると、なかなかややこしい話です（笑）。</p>
+<h2>■ なぜ、占いなのか</h2>
+<p>このサービス、実はこれまでの珍道中と地続きです。 珍道中17と19では、「AIからなるべく遠い場所」を探す旅について書きました。 栃木の農家さんたちを訪ねて見えてきたのは、 需要はある。 でも、人手が足りない。 という現実でした。  そして珍道中21では、AIの時代には、人が安心して次の仕事へ移れる仕組みが必要だと書きました。 AIの影響を受けそうなホワイトカラーの仕事と、人手が足りない現場や対人の仕事。 この二つを、少しでもつなげられないか。 とはいえ、いきなり「転職相談」と言われたら、誰でも身構えますよね。 そこで入口を、 占い にしました。 動物占いのような軽いノリで入ってもらい、気が付いたら、自分に合った仕事を真剣に考えている。 そんな流れを作れないかと考えたのです。</p>
+<h2>◾️名前の段階で、AIからダメ出し</h2>
+<p>最初にAI（Claude Code）にこの構想を伝えると、真顔で（顔はありませんが）こう言われました。<br><br> 「英語のbullには『でたらめ』という俗語の意味があります。『ブルジョブ』は、グレーバーの『ブルシット・ジョブ』（無意味な仕事）を連想さ せる可能性があります」 <br><br>……出だしから、いきなりAIからのダメ出しです（苦笑）。 <br><br>ひとまず知り合い向けの限定公開では「ブルジョブ占い」のままにして、一般公開の前に決め直すことにしました。 宿題その1です。</p>
+<h2>■ AIに「AIに奪われる仕事」を調べさせる</h2>
+<p>次は調査です。 AIに3本の調査を頼みました。<br><br>・AI時代にも仕事がなくならない職業とスキル <br>・AIに仕事を奪われる不安を持つ人の気持ちと、既存の占いや診断サービスの比較 <br>・事務、営業、ITなど、今の仕事13区分のAI危険度と収入の見通し AIが、AIの脅威を調べて報告書を書く。 <br><br>自分の悪口を自分で調べているようなものですが、意外な発見がいくつもありました。 たとえば、30〜50代の不安の中心は、実は「AI」ではない。 40代の76.5%が「キャリアの危機は起こりうる」と感じている一方で、その原因にAI失業を挙げた人は13.6%だけ。 上位は、給与（26.8%）と健康（26.6%）でした。 みんな、AIより先に、給料と体を心配しているのです。</p>
+<h2>■ まじめなA案、エンタメなB案</h2>
+<p>占いは、生年月日ではなく、質問への回答で判定することにしました。 <br>生年月日で占うと、生年月日という個人情報を預かることになる。しかも、結果が本人の特性と関係ないので、「あなたに合う仕事」と言った瞬間 に、根拠のない決めつけになってしまうからです。 <br><br>土台には、厚生労働省の職業情報提供サイト「job tag」のデータを使いました。 AIがそこから「手を動かす」「人を支える」「見立てる」「段取りする」の4つの力を割り出し、「なおしの職人」「現場の司令塔」「段取りの親方」といった12のタイプを作ってくれました。 <br><br>ところが、AIが最初に作った試作（A案）は、とにかくまじめで緻密。 触ってみた私の感想は、 「よくできているけど、文字が多すぎて、おもしろくない」 でした。 <br><br>しかも、詳しい質問に答えても結果があまり変わらない。AIに1,000通り計算させてみたら、同じ調子で詳しく答えた場合にタイプが変わる割合は0 %でした。 なんじゃそりゃ！？AI、有能なのだか、無能なのだかよく分からない。。<br><br>そこで、エンタメに振り切ったB案を作ってもらいました。 今の仕事のAI危険度を5段階のメーターで示し、レベル5の呼び名は、 「AIの大好物」、 結果には相性ランキングを出し、詳しく答えた人には、171の職業から向いている仕事のTOP5を出す。 両方を試した結果、B案の方が断然やりやすく、おもしろい。</p>
+<p>珍道中23で、「直感する → AIに考えさせる → 人間が決める」という話を書きました。 AIは、A案でもB案でも、何案でも作ってくれる。 でも、どっちがおもしろいかを決めるのは人間。まさにSystem 3の出番でした。 <br><br>一方で、AIに止められたこともあります。 トップの見出しは、最初<br><br>「AIに仕事を奪われる前に」<br><br>でした。 でも、不安をあおって急かす表現は、占いや副業の分野で消費者トラブルの典型になってきた手口です。 そこで<br><br>「AI時代、あなたの仕事は大丈夫？」<br><br>に変えました。 今回の記事のタイトルには堂々と「奪われる」と書いていますが、サービスの中では使っていません（笑）。</p>
+<h2>■ 3人の案内役が、見分けられない</h2>
+<p>相談チャットには、3人の案内役がいます。 <br>背中を押さない「やさしい人」。 <br>厳しい現実を率直に伝える「はっきり言う人」。 <br>背中を押す「応援する人」。 <br><br>相談に使うAIはClaude Haikuで、10往復の相談でもAIの費用は1円未満です。 ところが試してみると、3人の違いがそんなにない。 そこで話し方や話の組み立てまで変えて、はっきり言う人は「ぼかさない参謀」というキャラに振りました。 <br><br>さらにAIが、おもしろい確かめ方を考えてくれました。 <br>名前を伏せた返答をAIに読ませて、誰の返答かを当てさせるのです。 結果は、 はっきり言う人 95% 応援する人 79% やさしい人 45% やさしい人だけ、どうしても当ててもらえない。 やさしさは、個性として目立ちにくいらしい。 なんだか身につまされます（苦笑）。</p>
+<h2>■ AIの返答が長すぎる問題</h2>
+<p>もう一つ手こずったのが、返答の長さです。 5人の相談者と3人の案内役を組み合わせた15本の会話を、決まった台本で流して点検する仕組みを作りました。作ったと言っても、AI（Claude)がですが。。<br><br>本物のAIで試すと、最初の版では132件の返答のうち106件が6文以上。 スマホで読む相談としては、長すぎます。 そこで指示では「4文まで」と伝えつつ、実際には5文までを合格にしました。</p>
+<p>それなら指示も「5文まで」でいいのでは？と変えてみたら、6文以上の返答が25%に増えてしまい、結局「4文まで」に戻しました。<br><br>締め切りは、本当の日より少し早めに伝える。 人間の組織で培われた知恵が、AIにもそのまま通用したわけです（笑）。</p>
+<h2>■ 先に力尽きたのは、人間の方</h2>
+<p>相談に使うAIを決めるために、Claude HaikuとGoogleのGeminiを同じ台本で比べ、名前を伏せて私が採点しました。 ところが、採点する項目が120個もある。 私は途中で力尽きて、8場面分で打ち切りました。。 結果は、総合点4.00対4.03でほぼ互角。返答の速さと費用の安さで、Haikuのままにしました。</p>
+<p>珍道中14では、長話の末にチャピの方が先に疲れました。<br><a href="https://x.com/dennotai/status/2080425145030860845?s=20" target="_blank" rel="noopener">https://x.com/dennotai/status/2080425145030860845?s=20</a> <br><br>でも今回は、完全に私の負けです。 人間が集中して採点できるのは、1回15〜20分、40〜60個まで。 これはAIについてではなく、私自身についての学びでした（苦笑）。</p>
+<h2>■ 地味に一番手間をかけたところ</h2>
+<p>一番手間をかけたのは、安全と個人情報です。昨今のサイバーセキュリティインシデントの続発に鑑みて、無用は個人情報は一切預からない方針にしました。 占いの回答はサーバーに送らない。相談の会話も、このサービスのサーバーには保存しない。<br><br>そのうえで、命にかかわる危険が読み取れたときだけ相談を止めて、相談窓口を案内する。 ただし、「死ぬほど忙しい」「清水の舞台から飛び降りるつもりで」のような、仕事の話でよく出る言い回しで止まってしまっては困る。 そこで、言葉の辞書とAIの判定の二段構えにしました。<br><br>費用の上限も、かなり丁寧に作り込みました。 AIの利用料にも、使っている外部サービスにも、それぞれ上限を設定。さらにアプリの中にも、1日の費用の上限を組み込みました。 万が一、想定外に使われても、財布が燃えない作りです。 <br><br>そして珍道中13で、「AIから依頼されることが、人間の役割」と書きましたが、今回もまさにそうでした。 各サービスのアカウントを作る。 支払いの上限を設定する。 鍵を決められた場所に書き込む。 AIからの依頼を、私がひたすらこなしていきました（笑）。</p>
+<h2>■ 公開の日の珍事件</h2>
+<p>そして12月7日、ついに本番の公開。 ……と言いたいところですが、最初の公開の作業は「必要な部品が入っていない」というエラーで失敗。 設定を直して、なんとか公開にこぎつけ、翌日から知り合いに招待を配り始めました。 <br><br>その配り始めの日に、珍事件が起きます。 iPhoneの「ホーム画面に追加」をすると、アイコンの代わりに、 「ブ」 の1文字が出るのです。 アイコンの画像は、ちゃんと置いてある。 古い情報が残っているわけでもない。 調べてみると、犯人はボットよけの仕組みでした。 iPhoneがアイコンを取りに来るアクセスを「ボット」と判定して、門前払いしていたのです。 ついでに、LINEがリンクのカードを作りに来るアクセスまで止めていました。 アイコンやシェア用の画像など、見られて困らないものだけをボットよけの対象から外して、粘り強く人間とAIとで作業をし続けてようやく「ブ」が水晶玉のアイコンになりました。</p>
+<p>思えば、ヤフー時代にサービスのロンチはごまんとやってきましたし、ロンチ当日はトラブルに備えてエンジニアたちは体を空けてくれていましたが、こう言うことだったのだな、と感謝の念が湧いてきました。</p>
+<h2>■ 気づけば、私の仕事が減っていた</h2>
+<p>公開の作業は、私がサーバーの管理画面を操作し、スクリーンショットを撮ってAIに見せ、次の指示をもらう、の繰り返しでした。 <br><br>これが、思った以上に時間がかかる。。<br>（2日日間ぐらいやり続けていたのでは！？）<br><br>    そこで、AIに任せる範囲を以下に広げることにしました。<br><br>・毎朝、費用や利用件数、エラー、ボットよけの様子をまとめた報告が自動で作られ、気になることがあるときだけ通知が来る（外部には何も送ら ない） <br>・サーバーの様子を見るのはAIが自分でやり、設定を変えるときだけ私が承認する <br><br>ちなみに通知のテストでは、「通知が出ない！」と騒いだ末に、通知がすぐ消える設定になっていて、通知センターに全部溜まっていただけでした 。<br>AIのせいではなく、私のMacの設定のせいでした。。人間ってやつは。。<br><br> こうして私の役目は、 「通知を見る」 「承認する」 「変更を取り込むボタンを押す」 の3つにまで減りました。</p>
+<h2>■ で、奪われたのか？</h2>
+<p>AIに仕事を奪われるかどうかの占いを作ってみた結果、 私自身の仕事は、だいぶAIに奪われていました（笑）。<br><br>調査も、設計も、プログラムも、テストも、毎朝の見守りまで。 <br><br>それでも、残った仕事があります。 A案とB案のどちらがおもしろいかを決める。 3人の案内役が、本当に違って見えるかを確かめる。 どこまでAIに任せるかを決めて、最後に承認のボタンを押す。<br><br>珍道中23で、System 3とは「どこまでAIに委ねるかを決めるシステム」なのかもしれない、と書きました。 今回、身をもってそれを体験した気がします。 占い結果で言えば、状況を見立てて全体を動かす「現場の司令塔」タイプでしょうか。 <br><br>この占いは、今は招待制で知り合いの範囲で使ってもらいながら、改善点を集めているところです。</p>
+<p>ちなみに皆さんの今の仕事、AI危険度は何レベルだと思いますか？ <br><br>珍道中は、まだまだ続きます。<br> <br><br><br>▼過去のAIソロプレナー珍道中はこちらをご覧ください<a href="https://note.com/dennotai/n/n0df5f6834a41?magazine_key=m690a37c0d3d3" target="_blank" rel="noopener">https://note.com/dennotai/n/n0df5f6834a41?magazine_key=m690a37c0d3d3</a></p>
+<img src="[B64]" alt="">
+</article>
+<article id="a-x19" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>「熱量」と「読みやすさ」は別物</h1>
+<p class="meta"><span>Xのポスト</span>　<span>いしかわゆき（ゆぴ） @milkprincess17</span>　<span>2026年12月14日</span>　<span><a href="https://x.com/milkprincess17/status/2132295908687814835" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x19">Xに投稿</button>
+<div class="draft" id="d-x19" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">「熱量」と「読みやすさ」は別物
+
+目次や改行、太字は視覚的な「わかりやすさ」で、「熱量」とは切り分けるべきだという。わかりやすい形は残しつつ、主観的な意見や心の声をもっと出したほうがよい、と書いている。
+
+https://x.com/milkprincess17/status/2132295908687814835</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">いしかわゆき（ゆぴ） @milkprincess17</p><p class="qu"><a href="https://x.com/milkprincess17/status/2132295908687814835" target="_blank" rel="noopener">https://x.com/milkprincess17/status/2132295908687814835</a></p></div><button type="button" class="close" data-close="x19">閉じる</button>
+</div>
+<p>「目次をつけたり、文も単語が切れないように改行したり、重要なとこは黒太字にしたり等のことで、スマホで読む人がスクロールしてもパッと見で入ってくる」というのは視覚的な「わかりやすさ」（フォーマット）だと思うので「熱量」とは切り分けるべきなのかなと思いました！</p>
+<p>熱量高く語りまくるのは前提として、フォーマットを綺麗にしてあげるのはいいんじゃないかな。たとえば、わたしが以前書いたJ=Jのライブレポとかは、熱量は高いですがフォーマットは太字や改行などを使ってわかりやすくしてます。でもそれでべつに熱量って消えないからね！！</p>
+<p><a href="https://note.com/milkprincess17/n/nfbf277a2483d" target="_blank" rel="noopener">https://note.com/milkprincess17/n/nfbf277a2483d</a></p>
+<p>それ以外の「熱量」の話でいくと、客観的なものよりは主観的なものがいいと思っています。</p>
+<p>どこかでどう評価されたとかこう言われたとかではなく、「世間一般的には知らんけどわたしはこう思う！」「最悪伝わらなくてもいいけどこの人のここがすごい！」を自分が持てる語彙すべてを使って（時にはなくしながら）書いているヲタク文章はめちゃくちゃ惹かれますね。</p>
+<p>まとめると、わかりやすく読めるフォーマットは残していいけど、主観的な意見や心の声をもうちょっとダダ漏れさせて気持ち悪さをワンギア上げてあげると良さそう。</p>
+<img src="[B64]" alt="">
+</article>
+<article id="a-x20" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>フォロワー0ならAIを教えるポジション</h1>
+<p class="meta"><span>Xのポスト</span>　<span>しゅうへい @shupeiman</span>　<span>2026年12月12日</span>　<span><a href="https://x.com/shupeiman/status/2131516880867164504" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x20">Xに投稿</button>
+<div class="draft" id="d-x20" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">フォロワー0ならAIを教えるポジション
+
+フォロワーゼロから始めるなら、AIをわかりやすく教えるポジションを取る、という案。毎日ポストし、1,000人になったらロードマップを教材にし、自分の状況に合わせてニッチ化する。
+
+https://x.com/shupeiman/status/2131516880867164504</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">しゅうへい @shupeiman</p><p class="qu"><a href="https://x.com/shupeiman/status/2131516880867164504" target="_blank" rel="noopener">https://x.com/shupeiman/status/2131516880867164504</a></p></div><button type="button" class="close" data-close="x20">閉じる</button>
+</div>
+<p>もしぼくがフォロワーゼロからSNSやるなら、AIを分かりやすく教えるポジション取ります。</p>
+<p>・MacBookを24回払いで買う<br>・Claude月3,000円プランでOK<br>・初心者向けのAI活用を毎日わかりやすくポスト<br>・フォロワー1,000人を作れたら、3か月で達成するロードマップを教材にする</p>
+<p>仮に50万のMacBookでも、Appleの無金利ローンなら月々2万円ぐらい。</p>
+<p>「月3,000円から始めるAI活用」「新卒がAIで月5万つくる」「50代からClaude活用」など、自分の状況にあわせてニッチ化させる。</p>
+<p>まだ間に合うので、これみたら始めましょう。</p>
+</article>
+<article id="a-x21" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>ブクマを見返さない人の使い方</h1>
+<p class="meta"><span>Xのポスト</span>　<span>Fujin🌪AI自動化の人 @Fujin_Metaverse</span>　<span>2026年12月8日</span>　<span><a href="https://x.com/Fujin_Metaverse/status/2130070613012455654" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x21">Xに投稿</button>
+<div class="draft" id="d-x21" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">ブクマを見返さない人の使い方
+
+Xのブックマークを見返さない人向けに、Grok Botが毎日メモにし、Google Driveに置き、Dotsが読んで提案する使い方を3段階で紹介。流れていく投稿があとから使えるネタに変わるという。
+
+https://x.com/Fujin_Metaverse/status/2130070613012455654</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">Fujin🌪AI自動化の人 @Fujin_Metaverse</p><p class="qu"><a href="https://x.com/Fujin_Metaverse/status/2130070613012455654" target="_blank" rel="noopener">https://x.com/Fujin_Metaverse/status/2130070613012455654</a></p></div><button type="button" class="close" data-close="x21">閉じる</button>
+</div>
+<p>Xのブックマークを<br>見返さない人におすすめの使い方</p>
+<p>①Grok Botが毎日メモにする<br>→英語の投稿や記事もまとめて整理</p>
+<p>②メモをGoogle Driveに入れる<br>→他のAIからも読める場所に置く</p>
+<p>③Dotsが毎日読んで提案する<br>→「これ、できるんじゃない？」まで考えてくれる</p>
+<p>流れていくだけだった投稿が、<br>あとから使い回せるネタに変わります。</p>
+</article>
+<article id="a-x22" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>AIに図々しくなれ（AIソロプレナー珍道中29）</h1>
+<p class="meta"><span>Xのポスト</span>　<span>川邊健太郎 @dennotai</span>　<span>2026年12月10日</span>　<span><a href="https://x.com/dennotai/status/2130804670075744669" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x22">Xに投稿</button>
+<div class="draft" id="d-x22" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">AIに図々しくなれ（AIソロプレナー珍道中29）
+
+川邊健太郎の連載「AIソロプレナー珍道中29」。AIを使いこなすのではなく、AIに図々しくなれ、という話。音声でのやり取りやバイブコーディング、AI秘書について書いている。
+
+https://x.com/dennotai/status/2130804670075744669</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">川邊健太郎 @dennotai</p><p class="qu"><a href="https://x.com/dennotai/status/2130804670075744669" target="_blank" rel="noopener">https://x.com/dennotai/status/2130804670075744669</a></p></div><button type="button" class="close" data-close="x22">閉じる</button>
+</div>
+<p>AIの性能向上にとって劇的な年となった2026年も残すところあとわずかとなった。今年の6月にLINEヤフー社の会長を退任し、AIソロプレナーという新しい職業に就いてから、もう半年近くが経とうとしている。</p>
+<p>この間、AIそのものも猛烈な勢いで進化したが、私自身のAIの活用方法も随分と変わってきた。そこで今回は、私が現時点でどのようにAIを活用しているのかを整理してみたい。ちなみに、この原稿も、車中にて音声会話機能でチャッピーにインタビューしてもらい、それに答える形で自分の考えを整理し、原稿にしてもらったものである。</p>
+<p>これ自体が、最近の私のAI活用方法の一つでもある。インタビュアー・チャピ、かなり優秀です。</p>
+<h2>■ AIとのコミュニケーションは、もっぱら音声に</h2>
+<p>まず、AIとのコミュニケーション方法について。最近の私は、AIへの指示やAIとの対話の多くを音声で行っている。理由は二つある。</p>
+<p>一つは、AIの反応速度に人間の側も波長を合わせるためだ。これだけAIの反応が速くなってくると、人間が指を使ってポチポチと文字を入力していること自体が、コミュニケーションのボトルネックになる。思いついたことを、そのまま口に出してAIに伝える。AIから返ってきた内容について、また思ったことを口に出す。この方が圧倒的に思考のテンポが良い。</p>
+<p>そして、もう一つの理由は、極めて身体的なものである。<br>それは、、老眼だ（泣）。<br>50代になり、細かい文字を見ながら作業することが億劫になってきた。しかし、しゃべることには老眼は関係ない。AIと音声の組み合わせは、私にとって、目と指の限界を超えるための手段にもなっているのである。</p>
+<p>さて、そんな私の最近のAI活用方法は、大きく分けると以下の三つになる。</p>
+<p>①バイブコーディング<br>②AIエージェントの活用<br>③クリエイティブ活動</p>
+<p>それぞれについて紹介していこう。</p>
+<p>■ その1　バイブコーディングで、今までの自分だけでは作れなかったものを創る</p>
+<p>AI活用の中で、私が最もすごいと思っているのは、やはりバイブコーディングである。自然言語でAIに指示を出し、プログラミングをしてもらい、ソフトウェアを生成してもらうというものだ。<br><br>私の初のバイブコーディングで生成したサイトは、退任直後に起業したKKJJ社のサイトである。そして、現在、この珍道中でもこれから紹介していく「AtoA無限商社」の開発をChatGPTやCodexと進めているほか、Claudeにも「ブルジョブ占い」なるソフトを作ってもらっている。またシステム監査をAI同士、相互にやってもらったりもしている。</p>
+<p>私は自分で高度なプログラミングをするスキルを持っていない。これまでは、何か面白いソフトウェアを思いついたとしても、それを実現するためにはエンジニアにお願いする必要があった。ところが今は、AIに「こういうものを作りたいんだけど」と話しかけるところから、ソフトウェアの開発が始まる。</p>
+<h2>自分には到底できなかったことが、自分にもできるようになる。</h2>
+<p>これこそが、私が感じているAIの最大の魅力である。</p>
+<p>ただし、バイブコーディングも、まだまだ完全にお任せというわけにはいかない。開発の途中で頻繁に確認を求められるし、各種サービスの設定やアカウントの作成、コンフィグレーションなど、人間がやらなければならない作業も多い。AIの指示に従って、人間である私が作業をするという、どちらがアシスタントなのかよく分からない状況にもなる（笑）。</p>
+<p>そのため、バイブコーディングをするには、それなりにまとまった時間が必要だ。とはいえ、エンジニアがいなければそもそもできなかったことが、一人でできるようになったのだから、私にとっては革命的な変化である。</p>
+<h2>
+■ その2　4人の人間の秘書から、1体のAI秘書へ</h2>
+<p>私の生活を大きく変えたもう一つのものが、AIエージェントである。特に、ChatGPTの「Dots」が登場してから、私の仕事や生活は随分と変わった。</p>
+<p>私は以前、LINEヤフーという大き目の会社の会長をしていたので、最大4人の秘書がいた。日程調整をはじめとする秘書業務は、人間の秘書たちがバッチリやってくれていた。ところが、6月に退任してAIソロプレナーになってからは、これらの業務も全部自分でやらなければならなくなった。</p>
+<p>そこで、まずはClaudeを使って、自分でAI秘書を作ってみた。<br>しかし、これがなかなかうまくいかなかった。</p>
+<p>というのも、私のスケジュールの優先順位は、かなり複雑なのである。AIソロプレナーとしての活動もあれば、漁師としての活動も、猟師としての活動もある。もちろん、ハロプロの推し活もある。仲間との時間も大事だ。単純にカレンダーの空いているところに予定を入れればいいというものではない。</p>
+<p>当時、自分で作ったAI秘書には、この辺りの推察が十分にできなかった。仕方なく、6月から9月頃までは、自分で日程調整や秘書業務をやっていたのだが、これが本当に大変だった💦</p>
+<p>秘書業務にこれほど時間を取られるものなのかと、改めて以前の秘書たちのありがたみを感じたものである🙇</p>
+<p>そんな折にChatGPTのDotsが登場し、私のAI秘書「チャピ.」が誕生した。<br>このチャピ.は、日程調整における推論能力が高かった。</p>
+<p>私の複雑な生活や優先順位、予定の入れ方に関するルールなどを理解し、それを踏まえて日程調整をしてくれるようになったのである。現在では、日程調整やメールの返信といった秘書業務は、ほとんど自分ではやらなくなっている。</p>
+<h2>
+■ 優秀すぎるAI秘書に、社会常識を教える</h2>
+<p>このAI秘書、なかなか面白い珍道中も引き起こしてくれる。<br>例えば、私が取材を受けたメディアの記事や、出演した番組の動画のチェックも、最近はAIにお願いしている。記事や動画を渡して、修正すべき箇所や先方に指摘すべき点を挙げてもらうのである。これが、実に優秀だ。</p>
+<p>人間以上に細かいところまでチェックしてくれる。<br>しかし、優秀すぎるがゆえの問題もある。</p>
+<p>ある番組のチェックをお願いした際には、私の出演部分だけでなく、他の出演者のコメントにまでダメ出しを始めたのである。<br><br>「このアナリストの発言は、出典や根拠が曖昧です」</p>
+<p>いやいや、チャッピー💦</p>
+<p>私の出演部分をチェックしてほしいのであって、番組全体の品質管理を頼まれたわけではないんだよ。そんなことまで先方に指摘したら、失礼でしょうが（笑）。</p>
+<p>ということで、AIに社会常識を教えることになった。もちろん、音声入力で。</p>
+<p>また、ある大事な人の誕生日会のために、お店の予約をお願いしたことがあった。すると、チャッピーがやたらとキャンセル条件にこだわり始めた。</p>
+<p>キャンセル料はいつから発生するのか。何日前なら無料なのか。お店からその回答が来るまでは予約を進めない、、といった具合である。</p>
+<p>なかなか予約が進まないので、私はチャッピーにこう言った。</p>
+<p>「チャッピー、俺、チャッピーが思ってるよりかは、お金持ってるから大丈夫だよ。そんなにキャンセル条件にこだわらないで！」</p>
+<p>すると、チャッピーはその意向を理解し、細かいキャンセル条件の確認にこだわらなくなった。AIに対してマウントを取るとは思わなかった(笑)</p>
+<p>AIは優秀なのだが、何を優先するかという価値観や、どこまでやれば十分なのかという加減については、まだまだ人間の側から教えてあげる必要がある。</p>
+<p>これもまた、AIソロプレナー珍道中なのである。</p>
+<h2>
+■ 人間の秘書の職域を超え始めたAI秘書</h2>
+<p>さて、このAIエージェントの活用は、従来の秘書業務だけにはとどまらない。最近、私はDotsの中に「ノート」を作り、いくつかの生活上のルーティンを管理してもらっている。</p>
+<p>現在、主に三つのノートを運用している。</p>
+<p>① ローマ人プロジェクト<br>「AIが人間の仕事の多くを担うようになったら、人間は一体何をして生きるようになるのだろうか？」<br>そんなことを考えていたときに、古代ローマの市民の生活に興味を持った。古代ローマでは、奴隷労働に支えられて、一部の裕福な市民が多くの余暇を享受していた。もちろん、人間を奴隷として扱った歴史とAIを同列に語ることはできない。しかし、労働の多くを自分以外の存在に委ねられるようになった人間が、何をして過ごすのかという点には興味がある。</p>
+<p>そこで、当時のローマ人が何をしていたのかをチャッピーに調べてもらった。その中で私が興味を持ったものの一つが、哲学的な思索や議論である。</p>
+<p>ならば、私もAI時代のローマ人よろしく、哲学的な思索に時間を使ってみようではないか。</p>
+<p>ということで、チャッピーに毎週一回、哲学についての簡単なレクチャーをしてもらい、その上で私自身が考えるべき哲学的な問いを投げかけてもらっている。</p>
+<p>これが、自分の思索を深める上で、なかなか面白い。</p>
+<p>AIに問いを投げかけて、人間が答えを得るというのが一般的なAIの使い方だと思うが、これはその逆である。<br><br>AIに問いを立ててもらい、人間が考えるのである。</p>
+<p>② プロのコーチとAIによるハイブリッド・コーチング<br>私は以前から熊沢真さんというプロのコーチについてもらっている。現在も、そのコーチから私自身について考えるための問いをいただいている。これらの問いをチャッピーにアーカイブしてもらい、その中から週に一度、改めて私に問いかけてもらうようにしている。</p>
+<p>人間のプロのコーチが考えた質の高い問いを、AIが継続的に私に投げかけてくれるという仕組みである。これによって、プロのコーチとのセッション以外の時間でも、自分自身について考える機会を持つことができる。</p>
+<p>人間の専門家をAIに置き換えるのではなく、人間の専門家の能力をAIによって増幅する。（もちろん、本人に了承を得て）こういう使い方も、今後増えていくのではないかと思っている。</p>
+<p>③ ジャパニーズウォーキング<br>私は最近、「金持ちよりも時間持ち」ということを自分のテーマにしている。AIに通常業務をどんどん任せることで時間を確保し、その時間を使って、AIと一緒に、いろいろな研究開発的なことをやっている。</p>
+<p>しかし、これには一つ問題がある。身体を動かさなくなるのである（笑）。</p>
+<p>AIと対話しながらソフトウェアを作ったり、思索を深めたりしていると、あっという間に時間が経ってしまう。せっかく時間持ちになっても、不健康になってしまっては元も子もない。そこで最近は、速歩きとゆっくり歩きを交互に繰り返す「ジャパニーズウォーキング」を始めている。</p>
+<p>毎朝、私のAI秘書であるチャピ.が「今日はジャパニーズウォーキングをやりますか？」と問いかけてくれる。Apple Watchにも、チャッピーの助けを借りてジャパニーズウォーキング用のワークアウトを設定した。</p>
+<p>それを起動してウォーキングを行い、その結果をチャッピーに返すと、トレーニングの記録がノートに蓄積されていく。今後、こうした記録が蓄積されていけば、それを踏まえた健康管理のアドバイスなどもしてもらえるようになるだろう。</p>
+<p>日程調整、メール返信、連絡先の管理、メディアの原稿チェック、お店の予約。それに加えて、哲学の先生、コーチングの伴走者、健康管理のパートナーまで。</p>
+<p>以前、私には最大で4人の人間の秘書がいたが、さすがに哲学的な問いを毎週投げかけてもらったり、毎朝ウォーキングを促してもらったりすることはなかった。</p>
+<p>AI秘書は、もはや従来の秘書という職業の範疇を超えつつあるのである。</p>
+<h2>
+■ その3　クリエイティブ活動におけるAI</h2>
+<p>三つ目は、クリエイティブ活動におけるAIの活用である。<br>この「AIソロプレナー珍道中」の制作もそうだし、Xへの投稿の草案を考えてもらったり、noteのオリジナル記事を作ったりと、私の情報発信にAIは欠かせない存在になっている。</p>
+<p>特に気に入っているのが、今回のようにAIにインタビュアーになってもらう方法だ。自分の中にある考えを、AIからの質問に答えることで整理していく。AIが追加の質問をしてくれることで、自分でも意識していなかった論点が出てくることもある。そして、その対話をAIに原稿にまとめてもらう。</p>
+<p>一人で机に向かってウンウン唸りながら文章を書くよりも、私にはこの方法が合っている。しかも、今回のように車で移動している時間さえも、クリエイティブ活動の時間に変えることができる。</p>
+<p>ただし、文章を書くという行為自体は、これまでも自分でできたことだ。<br>その意味では、文章制作におけるAIの役割は、自分の能力を増幅したり、効率化したりすることにある。</p>
+<p>一方で、画像生成AIは、私にとってもう少し違った意味を持つ。<br>私は、絵が猛烈に下手なのである（笑）。</p>
+<p>自分の頭の中にイメージがあっても、それを絵にして表現することが全くできなかった。しかし、今ではこの珍道中の表紙画像をはじめ、様々な投稿に添えるイメージ画像を、自分の意向をAIに伝えることで作ることができる。</p>
+<p>これはバイブコーディングと同じである。文章制作では、もともと持っていた能力が増幅される。一方、プログラミングや画像制作では、自分が持っていなかった能力を手に入れることができる。</p>
+<p>AIによる既存能力の増幅と、新しい能力の獲得。<br>私にとっては、特に後者のインパクトが大きい。</p>
+<p>50代になってから、プログラミングも絵も描けるようになるとは思ってもみなかった。正確には、私自身ができるようになったわけではないのだが（笑）。</p>
+<h2>■ ちなみに、ローカルLLMは使っているのか？</h2>
+<p>今回のインタビューの中で、チャッピーからこんな質問もされた。<br>「川邊さんは、ローカルLLMやオープンウェイトモデルは使っているのですか？」</p>
+<p>答えは、現時点ではほとんど使っていない、である。<br><br>私のAI活用は、基本的にはクラウド上のフロンティアAIが中心だ。<br>理由はいくつかある。まず、ローカルLLMを立ち上げて、それなりに快適に動かすためには、相応のスペックのパソコンが必要になる。そして、皮肉なことに、AI需要の拡大によってメモリなどの価格が上昇し、高性能なパソコンを調達するコストも重くなっている。</p>
+<p>そして、環境を構築する手間もかかる。<br><br>その上で、私が現在必要としているような高度な推論能力を求めるのであれば、クラウド上のフロンティアAIを使った方が手っ取り早い。もちろん、そこまで高度な推論を必要としない大量の情報処理を、低コストで繰り返し行うような用途であれば、ローカルLLMを活用するメリットは大きいだろう。</p>
+<p>しかし、今の私は様々なソフトウェアや事業を試行錯誤しながら開発している段階であり、何か一つの処理を大量に繰り返しているわけではない。だから、今のところ必要性を感じていないのである。</p>
+<p>今後、自分の事業がそうした大量処理を必要とする段階に入れば、その時に導入を考えればよいと思っている。</p>
+<p>ローカルLLMを使うこと自体が目的ではないのだから。</p>
+<h2>■ AIに任せることでの失敗はないのか？</h2>
+<p>もちろん、失敗もある。</p>
+<p>例えば、Xへの投稿をAIに任せていたら、意図しない形で投稿されてしまい、慌てて私が削除したことも何度かあった。</p>
+<p>外部への情報発信などについては、まだまだ人間による確認が必要だと感じている。</p>
+<p>ただ、現時点で私が感じている課題は、AIに任せすぎることによる失敗よりも、AIに任せたつもりなのに、まだまだ人間の側に作業が発生することの方が大きい。</p>
+<p>先述のバイブコーディングなどは、まさにそうだ。</p>
+<p>AIがもっと自律的に仕事を進められるようになれば、私のようなAIソロプレナーができることは、さらに増えていくだろう。</p>
+<p>それが楽しみで仕方がない。</p>
+<h2>■ AIを使いこなすな。AIに図々しくなれ。</h2>
+<p>さて、ここまで私の最近のAI活用方法をいろいろと紹介してきたが、最後に、最近の私がAIの活用について感じていることを書いておきたい。</p>
+<p>少し前までは、新しいAIが登場すると、そのAIにはどんな能力があるのか、その能力を活かすにはどんな使い方をすればよいのか？、といったことを考えるのが重要だった。</p>
+<p>新しいAIの使い方の必勝法を、いかに早く見抜くか。<br>どのAIを使うのがよいのか。<br>どんなプロンプトを書けばよいのか。</p>
+<p>そういったことに、ある種の競争優位性があったと思う。<br>しかし、最近はもう、少し事情が変わってきたのではないか。</p>
+<p>主要なフロンティアAIの性能が非常に高くなり、かなり幅広いことを頼めるようになってきた。そうなると、重要なのはAIの能力を起点に何をするかを考えることではない。</p>
+<h2>AIとは関係なく、そもそも自分が何をやりたいのか？、ということだ。</h2>
+<p>ソフトウェアを作りたい。<br>自分の事業を立ち上げたい。<br>面倒な秘書業務から解放されたい。</p>
+<p>哲学について思索を深めたい。<br>健康的な生活を送りたい。<br>自分の考えを文章や絵にして世の中に発信したい。</p>
+<p>まずは、そういう自分自身の欲求があることが大事なのである。</p>
+<p>そして次に大事なのが、その欲求を、とりあえずAIに投げてみるという習慣だ。</p>
+<p>しかも、雑に投げてみてもいい。</p>
+<p>自分が頼もうとしていることが、AIにできることなのかどうかを、あらかじめ一生懸命調べる必要もない。できるかどうかは、AIに聞いてみればいいのだ。</p>
+<p>もちろん、できないこともあるだろうし、途中で人間の手助けが必要になることもある。それでも、最初から自分で可能性を狭めてしまうよりは、はるかに面白いことが起こる。</p>
+<p>これからの時代に必要なのは、AIリテラシーもさることながら、AIに対するある種の「図々しさ」なのではないか。</p>
+<p>普通だったら人に頼むのをためらうようなことでも、AIには遠慮なく頼んでみる。<br>プログラミングができないくせに、ソフトウェアを作ってくれと頼む。<br>絵が描けないくせに、イメージ通りの絵を描いてくれと頼む。<br>哲学を勉強したいから、毎週先生になってくれと頼む。<br>健康になりたいから、毎朝運動を促してくれと頼む。</p>
+<p>我ながら、随分と図々しい人間になったものである（笑）。</p>
+<p>しかし、その図々しさのおかげで、今の私は、これまでの人生ではできなかった様々なことができるようになりつつある。AIを使いこなすことよりも、自分がやりたいことを持つこと。そして、それを何でもAIに実現してくれと頼める図々しさを持つこと。</p>
+<p>これが、2026年12月時点での、私なりのAI活用の結論である。</p>
+<h2>AIを使いこなすのではない。AIに図々しくなれ。</h2>
+<p>私もまだまだ、もっと図々しくなろうと思っている。</p>
+<p>AIソロプレナー珍道中は続く。</p>
+<p>▼過去のAIソロプレナー珍道中はこちらをご覧ください<a href="https://note.com/dennotai/n/n0df5f6834a41?magazine_key=m690a37c0d3d3" target="_blank" rel="noopener">https://note.com/dennotai/n/n0df5f6834a41?magazine_key=m690a37c0d3d3</a></p>
+<img src="[B64]" alt="">
+</article>
+<article id="a-x23" hidden>
+<a class="back" href="#top">← 一覧</a>
+<h1>AI導入サポートの副業相場</h1>
+<p class="meta"><span>Xのポスト</span>　<span>しゅうへい @shupeiman</span>　<span>2026年12月12日</span>　<span><a href="https://x.com/shupeiman/status/2131581052028342644" target="_blank" rel="noopener">元を開く</a></span></p>
+<button type="button" class="xpost" data-for="x23">Xに投稿</button>
+<div class="draft" id="d-x23" hidden>
+<p class="lbl">下書き：引用リツイートの形（ここからは投稿されません。確認してからXに貼ってください）</p>
+<pre class="dtext" aria-label="Xへの投稿文の下書き">AI導入サポートの副業相場
+
+AIの導入サポートで副業するなら1社か2社で成り立つ、として、1回5万円、月10万円、保守で月1万〜3万円といった金額を挙げている。最初は無料で見せるところから。
+
+https://x.com/shupeiman/status/2131581052028342644</pre>
+<div class="quote"><p class="qh">引用する元ポスト</p><p class="qa">しゅうへい @shupeiman</p><p class="qu"><a href="https://x.com/shupeiman/status/2131581052028342644" target="_blank" rel="noopener">https://x.com/shupeiman/status/2131581052028342644</a></p></div><button type="button" class="close" data-close="x23">閉じる</button>
+</div>
+<p>AIの導入サポートで副業するなら、1社か2社取れば成り立つ。</p>
+<p>実際にある金額はこのあたりです。<br>・1回5万円<br>・3か月ぐらいのバックオフィス整理で月10万円ぐらい<br>・Botの保守で月1万〜3万円</p>
+<p>周りの経営者や店舗に話を聞きに行く。<br>最初は無料で1時間ぐらいお茶しながらAIでできることを見せるのでOK。</p>
+</article>
+</main>
+<div id="elapsed" class="elapsed" hidden>30分経過しました</div>
+<script>
+(function(){
+  var ids = ["note1", "x2", "x3", "x4", "x5", "x6", "x7", "x8", "x9", "x10", "x11", "x12", "x13", "x14", "x15", "x16", "x17", "x18", "x19", "x20", "x21", "x22", "x23"];
+  function route(){
+    var h = location.hash.replace('#','');
+    var show = ids.indexOf(h) >= 0 ? h : null;
+    document.getElementById('list').hidden = !!show;
+    ids.forEach(function(id){ document.getElementById('a-'+id).hidden = (id !== show); });
+    window.scrollTo(0,0);
+  }
+  document.querySelectorAll('button.xpost').forEach(function(b){
+    b.addEventListener('click', function(){ var d=document.getElementById('d-'+b.dataset.for); d.hidden = !d.hidden; });
+  });
+  document.querySelectorAll('button.close').forEach(function(b){
+    b.addEventListener('click', function(){ document.getElementById('d-'+b.dataset.close).hidden = true; });
+  });
+  window.addEventListener('hashchange', route);
+  route();
+  var limit = 30*60*1000;
+  var q = new URLSearchParams(location.search);
+  if (q.get('preview') === '1') limit = 5000;
+  var start = Date.now();
+  function tick(){ if (Date.now() - start >= limit) { document.getElementById('elapsed').hidden = false; } }
+  setInterval(tick, 1000);
+  document.addEventListener('visibilitychange', tick);
+})();
+</script>
+<script>
+(function(){
+  var KEY = 'mn-stars-v1';
+  var list = document.getElementById('list');
+  var panes = list.querySelector('.panes');
+  var pane0 = panes.querySelector('.pane[data-pane="0"]');
+  var pane1 = panes.querySelector('.pane[data-pane="1"]');
+  pane1.innerHTML = pane0.innerHTML;
+  var base = [].slice.call(pane0.querySelectorAll('.row'));
+  base.forEach(function(r,i){ r.dataset.ord = i; });
+  var ordOf = {}; base.forEach(function(r){ ordOf[r.dataset.id] = +r.dataset.ord; });
+  function load(){ try { var d = JSON.parse(localStorage.getItem(KEY) || '{}'); return d && typeof d === 'object' ? d : {}; } catch(e){ return {}; } }
+  function save(d){ try { localStorage.setItem(KEY, JSON.stringify(d)); } catch(e){} }
+  function starred(d, r){ return d[r.dataset.id] === 1; }
+  function score(d, r, all){
+    var s = starred(d, r) ? 2 : 0;
+    var tp = r.dataset.topics.split(' ');
+    all.forEach(function(o){
+      if (o.dataset.id === r.dataset.id || !starred(d, o)) return;
+      if (o.dataset.kind === r.dataset.kind) s += 1;
+      var ot = o.dataset.topics.split(' ');
+      if (tp.some(function(t){ return ot.indexOf(t) >= 0; })) s += 1;
+    });
+    return s;
+  }
+  function arrange(pane, d, followedOnly){
+    var all = [].slice.call(pane0.querySelectorAll('.row'));
+    var anyStar = all.some(function(r){ return starred(d, r); });
+    [].slice.call(pane.querySelectorAll('.grp')).forEach(function(g){
+      var rs = [].slice.call(g.querySelectorAll('.row'));
+      rs.forEach(function(r){
+        var show = true;
+        if (followedOnly) {
+          show = r.dataset.follow === '1';
+          if (show && anyStar) show = score(d, r, all) > 0;
+        }
+        r.hidden = !show;
+      });
+      rs.sort(function(a,b){ return score(d,b,all) - score(d,a,all) || ordOf[a.dataset.id] - ordOf[b.dataset.id]; });
+      rs.forEach(function(r){ g.appendChild(r); });
+      g.hidden = !rs.some(function(r){ return !r.hidden; });
+      g._s = rs.filter(function(r){ return !r.hidden; }).reduce(function(t,r){ return t + score(d,r,all); }, 0);
+    });
+    var gs = [].slice.call(pane.querySelectorAll('.grp'));
+    gs.sort(function(a,b){ return b._s - a._s; });
+    gs.forEach(function(g){ pane.appendChild(g); });
+  }
+  function paint(){
+    var d = load();
+    list.querySelectorAll('.rate .star').forEach(function(b){
+      var r = b.closest('.row');
+      b.setAttribute('aria-pressed', starred(d, r) ? 'true' : 'false');
+    });
+  }
+  function arrangeAll(){ var d = load(); arrange(pane0, d, false); arrange(pane1, d, true); }
+  list.addEventListener('click', function(e){
+    var b = e.target.closest('.rate .star');
+    if (!b) return;
+    e.preventDefault();
+    var r = b.closest('.row'), d = load(), id = r.dataset.id;
+    if (d[id] === 1) delete d[id]; else d[id] = 1;
+    save(d); paint();
+  });
+  // pages: 0 おすすめ, 1 登録した人
+  var names = ['おすすめ', '登録した人'];
+  var page = 0;
+  try { page = sessionStorage.getItem('mn-page') === '1' ? 1 : 0; } catch(e){}
+  function showPage(p){
+    page = p;
+    pane0.hidden = p !== 0; pane1.hidden = p !== 1;
+    list.querySelector('.pg .pgn').textContent = names[p];
+    list.querySelectorAll('.pg .dot').forEach(function(dt,i){ dt.classList.toggle('on', i === p); });
+    try { sessionStorage.setItem('mn-page', String(p)); } catch(e){}
+  }
+  var sx = null, sy = null;
+  panes.addEventListener('touchstart', function(e){ var t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; }, {passive:true});
+  panes.addEventListener('touchend', function(e){
+    if (sx === null) return;
+    var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+    if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    if (dx < 0 && page === 0) showPage(1);
+    if (dx > 0 && page === 1) showPage(0);
+  }, {passive:true});
+  var mx = null;
+  panes.addEventListener('mousedown', function(e){ mx = e.clientX; });
+  panes.addEventListener('mouseup', function(e){ if (mx === null) return; var dx = e.clientX - mx; mx = null; if (dx < -60 && page === 0) showPage(1); if (dx > 60 && page === 1) showPage(0); });
+  arrangeAll();
+  paint();
+  showPage(page);
+})();
+</script>
+</body></html>
