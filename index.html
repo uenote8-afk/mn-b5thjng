@@ -94,6 +94,10 @@ article .srcnote{font-size:12px;color:var(--sub)}
 .tagempty{display:none;text-align:center;color:var(--sub);font-size:13px;padding:30px 0}
 /* article photos/thumbnails in full color */
 a.item img,article img{filter:none}
+
+/* feedback saved mark */
+.fbsent{font-size:11px;color:var(--sub);letter-spacing:.04em;margin-left:8px;opacity:0;transition:opacity .3s}
+.fbsent.on{opacity:1}
 </style><link rel="apple-touch-icon" href="apple-touch-icon.png?v=4"><link rel="icon" href="icon-512.png?v=4"><meta name="apple-mobile-web-app-title" content="MyNews"><meta name="apple-mobile-web-app-capable" content="yes"><style>.grp>.sec{display:none!important}</style><style>.item{padding-right:0!important}.item p.by{padding-right:86px}.rate{position:absolute!important;right:-6px;bottom:2px}</style><style>.xpost,.draft{display:none!important}</style><style>.item p.by{font-weight:700;color:var(--ink)}.item p.by .dt{font-weight:400;color:var(--sub)}article .meta span:nth-child(2){font-weight:700;color:var(--ink)}</style><style>.drate .rate{position:static!important;display:flex;justify-content:flex-start;gap:8px;margin:8px 0 18px}</style></head>
 <body><main>
 <div id="list" data-fixed-sections="1"><header class="mast"><div class="name">MN</div><div class="date">2026年12月18日（金）</div><div class="pg" aria-live="polite"><span class="pgn">おすすめ</span><span class="dot on"></span><span class="dot"></span></div></header><div class="tagbar" role="tablist" aria-label="テーマタグ"><button type="button" class="on" data-tag="">すべて</button><button type="button" data-tag="天気">天気</button><button type="button" data-tag="News">News</button><button type="button" data-tag="X">X</button><button type="button" data-tag="note">note</button><button type="button" data-tag="日本">日本</button><button type="button" data-tag="世界">世界</button><button type="button" data-tag="AI">AI</button><button type="button" data-tag="SNS">SNS</button><button type="button" data-tag="お金">お金</button><button type="button" data-tag="ビジネス">ビジネス</button></div>
@@ -1912,6 +1916,106 @@ https://x.com/notetetsugaku/status/2133347440132862332</pre>
     bar.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', (x.dataset.tag || '') === saved); });
     apply();
   }
+})();
+</script>
+
+<script>
+(function(){
+  // Good / Bad / コメント保存を Googleフォーム（マイニュース 好み記録）へ自動送信する。
+  // 端末内の保存（mn-stars-v1 / mn-comments-v1）と書き出しボタンはこれまでどおり残す。
+  var URL_ = 'https://docs.google.com/forms/d/e/1FAIpQLSdfSJKQhDejPp2ItwHnyXd28NtMwl0oohFTace9yNxRFGLjdA/formResponse';
+  var F = { date: 'entry.1016830166', id: 'entry.777569377', cat: 'entry.1494125820', author: 'entry.586836568',
+            title: 'entry.1888255337', url: 'entry.1294215620', rating: 'entry.1738493758', comment: 'entry.2119821253' };
+  var LKEY = 'mn-stars-v1', CKEY = 'mn-comments-v1';
+  function load(k){ try { var d = JSON.parse(localStorage.getItem(k) || '{}'); return d && typeof d === 'object' ? d : {}; } catch(e){ return {}; } }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function issueDate(){
+    var el = document.querySelector('header.mast .date');
+    var m = el && el.textContent.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+    if (m) return m[1] + '-' + pad(+m[2]) + '-' + pad(+m[3]);
+    var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  }
+  function info(id){
+    var row = document.querySelector('#list .pane .row[data-id="' + id + '"]');
+    var art = document.getElementById('a-' + id);
+    var sec = document.querySelector('.cmts[data-id="' + id + '"]');
+    var o = { id: id, cat: '', author: '', title: '', url: '' };
+    if (row) {
+      var kind = row.dataset.kind || '';
+      var tags = (row.dataset.tags || '').split(' ').filter(Boolean);
+      o.cat = [kind].concat(tags.filter(function(t){ return t !== kind; })).join(' / ');
+      var t = row.querySelector('.ttl'); if (t) o.title = t.textContent.trim();
+    }
+    if (art) {
+      if (!o.title) { var h = art.querySelector('h1'); if (h) o.title = h.textContent.trim(); }
+      var sp = art.querySelectorAll('.meta span'); if (sp.length > 1) o.author = sp[1].textContent.trim();
+      var a = art.querySelector('.meta a[href]'); if (a) o.url = a.href;
+    }
+    if (!o.author && row) { var by = row.querySelector('.by'); if (by && by.childNodes[0]) o.author = (by.childNodes[0].textContent || '').trim(); }
+    if (!o.url && sec) o.url = sec.dataset.url || '';
+    return o;
+  }
+  function ratingOf(id){ var v = load(LKEY)[id]; return v === 1 ? 'good' : (v === -1 ? 'bad' : ''); }
+  function mark(anchor, ok){
+    if (!anchor) return;
+    var host = anchor.closest('.drate') || anchor.closest('.rate') || anchor.closest('.cmts') || anchor.parentNode;
+    var s = host.querySelector('.fbsent');
+    if (!s) { s = document.createElement('span'); s.className = 'fbsent'; s.setAttribute('aria-live', 'polite'); host.appendChild(s); }
+    s.textContent = ok ? '記録済み' : '端末に保存（送信できず）';
+    s.classList.add('on');
+    clearTimeout(s._t); s._t = setTimeout(function(){ s.classList.remove('on'); }, 2200);
+  }
+  function send(id, rating, comment, anchor){
+    if (!window.fetch || !window.FormData) return;
+    var o = info(id), fd = new FormData();
+    fd.append(F.date, issueDate());
+    fd.append(F.id, o.id);
+    fd.append(F.cat, o.cat);
+    fd.append(F.author, o.author);
+    fd.append(F.title, o.title);
+    fd.append(F.url, o.url);
+    fd.append(F.rating, rating);
+    fd.append(F.comment, comment || '');
+    try {
+      fetch(URL_, { method: 'POST', mode: 'no-cors', body: fd, keepalive: true })
+        .then(function(){ mark(anchor, true); }, function(){ mark(anchor, false); });
+    } catch(e) { mark(anchor, false); }
+  }
+  // クリックの瞬間の状態を覚え、各処理（Good/Bad・コメント保存）が終わったあとに比べる
+  var pend = null;
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.rate .gb');
+    if (b) {
+      var box = b.closest('[data-id]'); if (!box) return;
+      pend = { type: 'rate', id: box.dataset.id, before: load(LKEY)[box.dataset.id], el: b };
+      return;
+    }
+    var sv = e.target.closest('.cmts .cmsave');
+    if (sv) {
+      var sec = sv.closest('.cmts'), ta = sec.querySelector('.cmin');
+      var text = ta ? ta.value.trim() : '';
+      if (!text) { pend = null; return; }
+      var arr = load(CKEY)[sec.dataset.id];
+      pend = { type: 'comment', id: sec.dataset.id, text: text, n: Array.isArray(arr) ? arr.length : 0, el: sv };
+      return;
+    }
+    pend = null;
+  }, true);
+  document.addEventListener('click', function(){
+    var p = pend; pend = null;
+    if (!p) return;
+    setTimeout(function(){
+      if (p.type === 'rate') {
+        var after = load(LKEY)[p.id];
+        if (after === p.before) return;
+        send(p.id, after === 1 ? 'good' : (after === -1 ? 'bad' : 'clear'), '', p.el);
+      } else {
+        var arr = load(CKEY)[p.id];
+        if (!Array.isArray(arr) || arr.length <= p.n) return;
+        send(p.id, ratingOf(p.id) || 'comment', p.text, p.el);
+      }
+    }, 0);
+  }, false);
 })();
 </script>
 </body></html>
